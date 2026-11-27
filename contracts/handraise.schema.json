@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Hand-raise",
+  "description": "One in-product request to talk to sales, posted to the routing webhook Revenue Operations runs. Growth owns the payload; RevOps owns what happens next.",
+  "type": "object",
+  "required": ["event_id", "occurred_at", "kind", "account_domain", "surface", "variant", "pql_score", "pql_tier"],
+  "properties": {
+    "event_id": {"type": "string"},
+    "occurred_at": {"type": "string", "format": "date-time"},
+    "kind": {"enum": ["contact_sales_submitted", "meeting_booked"]},
+    "account_domain": {"type": "string"},
+    "surface": {"enum": ["pricing_page", "limit_prompt", "contextual_assist"]},
+    "variant": {"enum": ["control", "limit_prompt", "contextual_assist", "none"]},
+    "pql_score": {"type": "integer", "minimum": 0, "maximum": 100},
+    "pql_tier": {"enum": ["hot", "warm", "cold"]},
+    "reasons": {"type": "array", "items": {"type": "string"}},
+    "requester_role": {"type": "string"},
+    "seats_interested": {"type": "integer"},
+    "message": {"type": "string"}
+  }
+}

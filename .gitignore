@@ -1,0 +1,11 @@
+__pycache__/
+.pytest_cache/
+.venv/
+.env
+data/warehouse.duckdb*
+data/pglite/
+data/sync_state.json
+web/node_modules/
+web/.next/
+web/tsconfig.tsbuildinfo
+data/raw/

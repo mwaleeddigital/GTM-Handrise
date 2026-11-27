@@ -1,0 +1,1 @@
+{"control": {"click": 0.0, "book": 0.0, "qualify": 1.0, "selfserve": 1.0}, "limit_prompt": {"click": 0.25, "book": 0.1, "qualify": 0.45, "selfserve": 0.85}, "contextual_assist": {"click": 0.35, "book": 0.55, "qualify": 1.25, "selfserve": 1.0}}

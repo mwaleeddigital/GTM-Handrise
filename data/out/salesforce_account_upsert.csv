@@ -1,0 +1,1509 @@
+Domain__c,PQL_Score__c,PQL_Tier__c,PQL_Reasons__c,Product_Users__c,Product_Active_7d__c,Product_Workspaces__c,Last_Product_Intent__c
+acmeanalytics.example,4,cold,created 1 API key; 1 pricing page view,10,10,4,2026-10-16
+acmeaspenstudio.example,15,hot,"about 687 employees; created 1 API key; 1 visit to SSO, admin or security pages",5,5,2,2026-10-18
+acmebio.example,6,cold,"about 637 employees; 2 visits to SSO, admin or security pages",13,13,8,2026-10-25
+acmebirchcapital.example,8,warm,hit the query limit 11 times; about 604 employees; usage up 236% on the two weeks before,4,4,1,
+acmebirchfoods.example,6,cold,hit the query limit 23 times; about 355 employees,9,9,3,
+acmecedardata.example,2,cold,,2,2,1,
+acmecedarsystems.example,3,cold,"1 visit to SSO, admin or security pages",4,4,3,2026-10-25
+acmecloud.example,23,hot,"1 visit to SSO, admin or security pages; hit the query limit 3 times",1,1,1,2026-10-22
+acmedata.example,3,cold,hit the query limit 3 times,1,1,1,
+acmedeltanetworks.example,5,cold,about 413 employees,4,4,3,
+acmedeltaresearch.example,6,cold,about 481 employees; hit the query limit 38 times,16,15,7,
+acmedeltastudio.example,8,warm,about 981 employees; hit the query limit 2 times,1,1,1,
+acmeenergy.example,11,warm,"about 7,817 employees; hit the query limit 20 times",12,12,4,
+acmefathomlegal.example,3,cold,,2,2,1,
+acmefathomlogistics.example,6,cold,created 1 API key; about 434 employees,5,5,5,
+acmegranitehealth.example,3,cold,,4,4,4,
+acmegroveanalytics.example,8,warm,created 2 API keys; hit the query limit 12 times,6,6,3,
+acmegrovestudio.example,9,warm,hit the query limit 73 times; about 850 employees,24,24,7,
+acmeharborlogistics.example,5,cold,about 645 employees,4,4,2,
+acmehealth.example,11,warm,hit the query limit 16 times; 2 pricing page views; about 425 employees,6,6,2,2026-10-01
+acmeiriscloud.example,2,cold,,4,4,3,
+acmeirissecurity.example,7,warm,usage up 920% on the two weeks before; hit the query limit 2 times,1,1,1,
+acmekestrelanalytics.example,46,hot,"about 3,298 employees; hit the query limit 79 times; created 4 API keys",19,19,4,2026-10-25
+acmelabs.example,6,cold,about 613 employees,24,22,12,
+acmelearning.example,3,cold,,2,2,1,
+acmelogistics.example,1,cold,created 1 API key,1,1,1,
+acmemedia.example,3,cold,usage up 177% on the two weeks before,2,2,1,
+acmemesasecurity.example,6,cold,"about 1,036 employees",4,4,2,
+acmenetworks.example,3,cold,,14,14,6,
+acmeonyxnetworks.example,7,warm,hit the query limit 3 times; about 365 employees,1,1,1,
+acmeopallegal.example,4,cold,about 613 employees,7,7,4,
+acmepartners.example,4,cold,1 pricing page view,3,3,2,2026-10-22
+acmeresearch.example,6,cold,about 506 employees; 1 pricing page view,6,6,3,2026-10-05
+acmerobotics.example,4,cold,usage up 540% on the two weeks before,1,1,1,
+acmesierralogistics.example,3,cold,,9,9,4,
+acmesoftware.example,3,cold,,5,4,3,
+acmetidalcloud.example,21,hot,"created 4 API keys; about 1,521 employees; hit the query limit 90 times",42,42,18,2026-10-20
+acmeumberbio.example,12,warm,"created 2 API keys; 3 visits to SSO, admin or security pages; about 405 employees",14,14,6,2026-10-18
+acmevertexnetworks.example,2,cold,,9,9,3,
+acmewillowsystems.example,2,cold,,3,3,1,
+acmeyarrowfoods.example,5,cold,about 348 employees,1,1,1,
+acmezephyrbio.example,2,cold,,1,1,1,
+acmezephyrfoods.example,5,cold,usage up 483% on the two weeks before; about 589 employees,1,1,1,
+acmezephyrhealth.example,15,hot,"1 visit to SSO, admin or security pages; about 358 employees",1,1,1,2026-09-15
+acmezephyrlabs.example,5,cold,hit the query limit 4 times; usage up 148% on the two weeks before,2,2,1,
+aspenacmeresearch.example,2,cold,,1,1,1,
+aspenanalytics.example,21,hot,"created 4 API keys; about 1,249 employees; 5 visits to SSO, admin or security pages",20,20,9,2026-10-24
+aspenaspendata.example,3,cold,,2,2,1,
+aspenaspennetworks.example,8,warm,about 288 employees,1,0,1,
+aspenbio.example,9,warm,hit the query limit 18 times; created 1 API key; 1 pricing page view,7,7,2,2026-09-27
+aspencapital.example,3,cold,,4,4,3,
+aspencloud.example,4,cold,about 400 employees,2,2,1,
+aspencobaltmedia.example,13,hot,"2 visits to SSO, admin or security pages; about 1,206 employees",4,4,1,2026-10-10
+aspendata.example,7,warm,created 1 API key; about 416 employees,10,10,4,
+aspendeltabio.example,3,cold,,2,2,1,
+aspendriftanalytics.example,3,cold,usage up 160% on the two weeks before,1,1,1,
+aspendriftcapital.example,5,cold,about 741 employees,7,7,2,
+aspenechocapital.example,10,warm,about 866 employees; created 1 API key; hit the query limit 25 times,12,12,5,2026-09-14
+aspenechocloud.example,4,cold,hit the query limit 5 times; about 262 employees,2,3,2,
+aspenechoenergy.example,2,cold,,1,1,1,
+aspenemberpartners.example,7,warm,"hit the query limit 19 times; 1 visit to SSO, admin or security pages; 1 pricing page view",8,8,4,2026-10-20
+aspenenergy.example,5,cold,about 469 employees,8,9,5,
+aspenfoods.example,5,cold,created 1 API key; about 263 employees,6,6,2,
+aspengrovestudio.example,7,warm,"about 1,343 employees",6,6,2,
+aspenhalosoftware.example,6,cold,2 pricing page views; hit the query limit 14 times,7,7,2,2026-09-25
+aspenhealth.example,10,warm,"hit the query limit 14 times; 1 visit to SSO, admin or security pages; about 296 employees",4,4,1,2026-10-05
+aspenkeelhealth.example,4,cold,hit the query limit 10 times,5,5,1,
+aspenkestrelenergy.example,5,cold,usage up 500% on the two weeks before,1,0,1,
+aspenlarklegal.example,5,cold,2 pricing page views; hit the query limit 14 times,7,7,1,2026-10-10
+aspenlearning.example,2,cold,,1,1,1,
+aspenlegal.example,3,cold,,8,8,3,
+aspenmedia.example,3,cold,,5,5,1,
+aspenmobility.example,2,cold,,5,6,4,
+aspenopalfoods.example,8,warm,"1 visit to SSO, admin or security pages; hit the query limit 8 times; about 368 employees",4,4,3,2026-10-19
+aspenopalsystems.example,5,cold,about 302 employees; hit the query limit 5 times,3,3,3,
+aspenpartners.example,4,cold,hit the query limit 26 times; created 1 API key,10,10,1,
+aspenpolarisrobotics.example,3,cold,,1,0,1,
+aspenresearch.example,8,warm,hit the query limit 28 times; created 1 API key,9,8,2,
+aspenrobotics.example,5,cold,hit the query limit 5 times,2,2,2,
+aspensecurity.example,30,hot,"created 4 API keys; about 1,009 employees; hit the query limit 86 times",30,30,10,2026-10-26
+aspensoftware.example,10,warm,2 pricing page views,1,1,1,2026-10-22
+aspenstudio.example,10,warm,"about 1,127 employees; created 1 API key",13,13,8,2026-10-07
+aspensystems.example,7,warm,"about 563 employees; hit the query limit 19 times; 1 visit to SSO, admin or security pages",9,10,4,2026-10-10
+beaconacmesystems.example,2,cold,usage up 140% on the two weeks before,1,1,1,
+beaconanalytics.example,11,warm,hit the query limit 30 times; about 565 employees; created 1 API key,12,12,4,2026-10-23
+beaconbeaconnetworks.example,6,cold,"about 1,089 employees",4,4,1,
+beaconbio.example,5,cold,about 314 employees,5,5,2,
+beaconbirchfoods.example,4,cold,usage up 228% on the two weeks before; about 304 employees,5,5,5,
+beaconbirchstudio.example,5,cold,about 528 employees,18,19,8,2026-09-15
+beaconcapital.example,4,cold,hit the query limit 10 times,5,5,1,
+beaconcloud.example,4,cold,hit the query limit 7 times,3,3,1,
+beacondata.example,4,cold,created 1 API key,5,5,1,
+beacondeltaenergy.example,8,warm,"about 2,014 employees",8,8,3,
+beaconechomobility.example,3,cold,about 305 employees,6,5,3,
+beaconembercapital.example,1,cold,,1,1,1,
+beaconembermobility.example,3,cold,,1,1,1,
+beaconenergy.example,16,hot,"hit the query limit 41 times; about 1,093 employees; 3 pricing page views",12,12,4,2026-10-22
+beaconfoods.example,3,cold,,1,1,1,
+beacongranitehealth.example,3,cold,,3,3,1,
+beacongrovelogistics.example,3,cold,hit the query limit 5 times,3,3,1,
+beaconharborrobotics.example,4,cold,1 pricing page view; hit the query limit 14 times,9,9,5,2026-09-13
+beaconjaderesearch.example,2,cold,,1,1,1,
+beaconkestrellegal.example,4,cold,about 513 employees,3,3,1,
+beaconlabs.example,4,cold,about 282 employees,5,5,3,
+beaconlearning.example,4,cold,about 351 employees; usage up 160% on the two weeks before,1,1,1,
+beaconlogistics.example,2,cold,,2,2,1,
+beaconlumenlogistics.example,5,cold,usage up 310% on the two weeks before; hit the query limit 5 times; about 280 employees,3,3,1,
+beaconmedia.example,6,cold,about 510 employees; hit the query limit 27 times,15,15,4,
+beaconmonarchlearning.example,2,cold,,1,1,1,
+beaconmonarchmobility.example,8,warm,about 977 employees; hit the query limit 24 times,10,10,5,
+beaconnetworks.example,2,cold,usage up 300% on the two weeks before,1,1,1,
+beaconnorthanalytics.example,7,warm,hit the query limit 26 times; about 339 employees; 1 pricing page view,12,11,5,2026-10-11
+beaconnorthbio.example,5,cold,hit the query limit 82 times,30,30,7,2026-10-24
+beaconnorthhealth.example,3,cold,about 416 employees; usage up 205% on the two weeks before,1,1,1,
+beaconpartners.example,2,cold,,1,1,1,
+beaconpolarismedia.example,3,cold,usage up 342% on the two weeks before; hit the query limit 2 times,1,1,1,
+beaconpolarisstudio.example,24,hot,"about 9,985 employees; created 2 API keys; 3 visits to SSO, admin or security pages",18,18,5,2026-10-24
+beaconresearch.example,4,cold,about 480 employees,3,3,3,
+beaconrobotics.example,7,warm,"about 1,252 employees",12,11,5,
+beaconsecurity.example,5,cold,about 715 employees,6,6,4,
+beaconsierrarobotics.example,5,cold,"about 1,255 employees",1,1,1,
+beaconsoftware.example,8,warm,hit the query limit 21 times; about 620 employees,6,6,1,
+beaconsystems.example,10,warm,hit the query limit 40 times; created 1 API key; 2 pricing page views,16,16,7,2026-10-26
+birchanalytics.example,13,hot,"about 2,015 employees; created 1 API key; hit the query limit 56 times",35,34,13,2026-10-04
+birchbeaconfoods.example,4,cold,hit the query limit 2 times,1,1,1,
+birchbio.example,7,warm,"hit the query limit 65 times; about 360 employees; 3 visits to SSO, admin or security pages",30,30,9,2026-10-18
+birchbirchcapital.example,19,hot,"2 visits to SSO, admin or security pages; hit the query limit 13 times; 1 pricing page view",4,4,3,2026-10-18
+birchbirchmedia.example,4,cold,,1,1,1,
+birchcapital.example,23,hot,"created 6 API keys; about 1,502 employees; hit the query limit 136 times",62,62,24,2026-10-22
+birchcloud.example,8,warm,hit the query limit 38 times; about 666 employees,12,12,4,
+birchcobaltenergy.example,4,cold,,4,4,3,
+birchcobaltfoods.example,3,cold,hit the query limit 2 times,1,1,1,
+birchcobaltpartners.example,8,warm,"hit the query limit 31 times; 3 visits to SSO, admin or security pages",12,12,3,2026-10-17
+birchdata.example,8,warm,"created 2 API keys; 2 visits to SSO, admin or security pages; 2 pricing page views",15,15,8,2026-10-26
+birchdeltadata.example,5,cold,"1 visit to SSO, admin or security pages; about 337 employees",7,7,2,2026-09-14
+birchdeltalogistics.example,11,warm,"about 1,663 employees; created 1 API key; hit the query limit 52 times",25,25,7,
+birchechologistics.example,6,cold,usage up 740% on the two weeks before,1,1,1,
+birchembermedia.example,4,cold,about 527 employees,3,3,2,
+birchenergy.example,6,cold,"about 2,282 employees",2,2,1,
+birchfathomfoods.example,31,hot,"1 visit to SSO, admin or security pages; hit the query limit 3 times; about 773 employees",1,1,1,2026-09-30
+birchfoods.example,12,warm,"about 1,615 employees; hit the query limit 56 times",17,17,3,2026-09-19
+birchharbordata.example,3,cold,,2,2,1,
+birchharborpartners.example,2,cold,,5,5,5,
+birchhealth.example,3,cold,,6,6,2,
+birchjuniperenergy.example,9,warm,created 1 API key; hit the query limit 25 times; about 384 employees,12,12,4,2026-10-24
+birchjuniperlearning.example,4,cold,hit the query limit 5 times,2,2,1,
+birchkeellegal.example,7,warm,about 623 employees; hit the query limit 12 times,5,5,2,
+birchkestrelenergy.example,6,cold,"about 2,871 employees",1,1,1,
+birchlabs.example,3,cold,,1,1,1,
+birchlarkrobotics.example,5,cold,created 1 API key,9,8,4,
+birchlearning.example,19,hot,"about 3,478 employees; 9 visits to SSO, admin or security pages; created 1 API key",36,38,16,2026-10-26
+birchlogistics.example,4,cold,created 1 API key; 1 pricing page view,8,8,3,2026-10-03
+birchmesadata.example,13,hot,"hit the query limit 32 times; about 1,176 employees; created 1 API key",10,9,4,
+birchmesalegal.example,7,warm,"hit the query limit 22 times; about 398 employees; 1 visit to SSO, admin or security pages",9,9,3,2026-10-15
+birchmonarchrobotics.example,3,cold,,6,6,1,
+birchnetworks.example,8,warm,"about 2,677 employees",16,16,7,
+birchnorthlearning.example,3,cold,,1,1,1,
+birchonyxanalytics.example,4,cold,about 305 employees,4,3,2,
+birchonyxrobotics.example,7,warm,"about 1,032 employees; hit the query limit 54 times",32,32,14,2026-10-02
+birchpartners.example,2,cold,,3,2,2,
+birchresearch.example,2,cold,hit the query limit 2 times,1,1,1,
+birchrobotics.example,11,warm,"about 3,759 employees; 2 visits to SSO, admin or security pages",15,15,7,2026-10-23
+birchsecurity.example,4,cold,,2,2,1,
+birchsoftware.example,7,warm,"about 1,300 employees; hit the query limit 8 times",4,4,1,
+birchstudio.example,18,hot,"about 1,642 employees; hit the query limit 29 times; 3 pricing page views",11,11,2,2026-10-26
+birchsystems.example,4,cold,about 314 employees,1,1,1,
+birchvertexbio.example,9,warm,"about 2,039 employees; hit the query limit 2 times",1,1,1,
+birchyarrowdata.example,4,cold,1 pricing page view; hit the query limit 5 times,3,3,2,2026-10-10
+birchyarrowsecurity.example,5,cold,"about 329 employees; 1 visit to SSO, admin or security pages",12,12,3,2026-09-16
+birchzephyrnetworks.example,3,cold,hit the query limit 2 times; usage up 142% on the two weeks before,1,1,1,
+cedaracmedata.example,1,cold,,2,2,2,
+cedaranalytics.example,16,hot,"about 1,595 employees; hit the query limit 10 times; 1 visit to SSO, admin or security pages",3,3,1,2026-10-17
+cedarbeaconbio.example,9,warm,"2 visits to SSO, admin or security pages; hit the query limit 11 times",5,5,3,2026-10-13
+cedarbeaconsystems.example,3,cold,,1,1,1,
+cedarcapital.example,7,warm,"about 1,246 employees",2,2,2,
+cedarcloud.example,5,cold,"1 visit to SSO, admin or security pages; hit the query limit 9 times",5,5,1,2026-10-22
+cedardata.example,5,cold,"1 visit to SSO, admin or security pages",5,5,2,2026-10-05
+cedardriftlearning.example,15,hot,hit the query limit 102 times; about 762 employees,18,18,2,
+cedarechofoods.example,13,hot,"about 3,652 employees; created 1 API key; 1 visit to SSO, admin or security pages",9,9,4,2026-10-12
+cedarechosystems.example,3,cold,,3,3,1,
+cedaremberstudio.example,54,hot,"7 visits to SSO, admin or security pages; about 1,960 employees; created 2 API keys",8,8,3,2026-10-24
+cedarenergy.example,3,cold,,6,6,2,
+cedarflintenergy.example,3,cold,about 348 employees,1,2,1,
+cedarfoods.example,2,cold,usage up 243% on the two weeks before,1,1,1,
+cedarharborrobotics.example,7,warm,usage up 1000% on the two weeks before; about 318 employees,1,1,1,
+cedarlabs.example,4,cold,,5,5,1,
+cedarlearning.example,11,warm,"about 632 employees; 6 visits to SSO, admin or security pages; hit the query limit 60 times",26,27,9,2026-10-25
+cedarlegal.example,3,cold,hit the query limit 8 times,4,4,3,
+cedaronyxdata.example,4,cold,about 423 employees,3,3,1,
+cedaronyxlabs.example,2,cold,usage up 325% on the two weeks before,1,1,1,
+cedaropalnetworks.example,11,warm,"1 visit to SSO, admin or security pages",1,1,1,2026-10-22
+cedarparhq.example,1,cold,hit the query limit 2 times,1,1,1,
+cedarpartners.example,6,cold,about 722 employees,5,5,2,
+cedarquillsecurity.example,3,cold,hit the query limit 4 times,1,1,1,
+cedarresearch.example,4,cold,,3,2,2,
+cedarrobotics.example,5,cold,about 430 employees; hit the query limit 9 times,5,5,1,
+cedarsystems.example,5,cold,about 608 employees; usage up 140% on the two weeks before,1,1,1,
+cedarumbercloud.example,3,cold,,1,1,1,
+cedarvertexmobility.example,6,cold,about 634 employees; created 1 API key,9,9,4,
+cedarzephyrbio.example,5,cold,about 818 employees; usage up 153% on the two weeks before,2,2,1,
+cobaltanalytics.example,2,cold,,1,1,1,
+cobaltbio.example,14,hot,"about 8,035 employees; usage up 223% on the two weeks before; 1 visit to SSO, admin or security pages",9,9,2,2026-10-12
+cobaltcapital.example,4,cold,hit the query limit 2 times,1,1,1,
+cobaltcloud.example,3,cold,,3,3,2,
+cobaltcobalthealth.example,7,warm,"1 visit to SSO, admin or security pages",2,2,1,2026-09-30
+cobaltechomobility.example,4,cold,usage up 380% on the two weeks before,2,2,2,
+cobaltechonetworks.example,1,cold,,1,1,1,
+cobaltflintmedia.example,3,cold,hit the query limit 7 times,2,2,1,
+cobaltgranitemobility.example,7,warm,about 991 employees; usage up 208% on the two weeks before,4,3,3,
+cobaltgrovenetworks.example,9,warm,created 2 API keys; about 409 employees; hit the query limit 19 times,11,11,6,2026-09-27
+cobaltgrovesecurity.example,9,warm,"about 812 employees; created 1 API key; 1 visit to SSO, admin or security pages",8,8,4,2026-10-26
+cobaltindigorobotics.example,3,cold,,3,3,2,
+cobaltjuniperbio.example,8,warm,"about 822 employees; 1 visit to SSO, admin or security pages; hit the query limit 11 times",7,7,5,2026-10-09
+cobaltjuniperlearning.example,10,warm,created 2 API keys; about 631 employees,16,16,3,2026-10-19
+cobaltlearning.example,6,cold,"1 visit to SSO, admin or security pages; about 290 employees",5,5,1,2026-10-25
+cobaltlegal.example,4,cold,about 664 employees,2,2,2,
+cobaltlogistics.example,2,cold,,5,5,2,
+cobaltmedia.example,6,cold,about 587 employees; usage up 440% on the two weeks before,1,1,1,
+cobaltmesadata.example,11,warm,hit the query limit 25 times; created 1 API key; about 403 employees,9,9,1,2026-10-18
+cobaltmesaenergy.example,2,cold,usage up 180% on the two weeks before,1,1,1,
+cobaltmesanetworks.example,10,warm,"about 1,070 employees; 1 visit to SSO, admin or security pages; hit the query limit 7 times",4,4,3,2026-10-04
+cobaltmobility.example,17,hot,1 pricing page view; about 519 employees; hit the query limit 2 times,1,1,1,2026-09-16
+cobaltmonarchsystems.example,4,cold,hit the query limit 2 times,1,1,1,
+cobaltnetworks.example,3,cold,,2,2,1,
+cobaltnimbussoftware.example,6,cold,"about 1,123 employees",5,4,3,
+cobaltnorthresearch.example,2,cold,usage up 580% on the two weeks before,1,1,1,
+cobaltnorthsecurity.example,2,cold,usage up 200% on the two weeks before,2,2,2,
+cobaltpartners.example,8,warm,"about 1,516 employees; hit the query limit 53 times",30,29,7,2026-10-06
+cobaltredwoodenergy.example,7,warm,about 531 employees; created 1 API key,3,3,1,
+cobaltresearch.example,4,cold,usage up 168% on the two weeks before,2,2,1,
+cobaltrobotics.example,4,cold,about 404 employees,1,1,1,
+cobaltsierrasystems.example,7,warm,"about 1,409 employees; hit the query limit 2 times; usage up 200% on the two weeks before",1,1,1,
+cobaltsoftware.example,3,cold,usage up 460% on the two weeks before,2,2,2,
+cobaltvertexlabs.example,4,cold,hit the query limit 2 times,1,1,1,
+cobaltwillowpartners.example,4,cold,usage up 290% on the two weeks before,1,1,1,
+cobaltzephyrsystems.example,3,cold,,1,1,1,
+deltaanalytics.example,3,cold,,4,3,3,
+deltabeaconcloud.example,5,cold,about 770 employees,3,2,1,
+deltabio.example,7,warm,"2 visits to SSO, admin or security pages",6,6,3,2026-10-08
+deltabirchbio.example,5,cold,created 1 API key,2,2,1,
+deltacapital.example,4,cold,hit the query limit 2 times,1,1,1,
+deltacedarcapital.example,6,cold,"about 407 employees; 1 visit to SSO, admin or security pages; 1 pricing page view",8,9,6,2026-10-17
+deltadeltamobility.example,5,cold,about 896 employees,2,1,1,
+deltadriftdata.example,16,hot,created 2 API keys; hit the query limit 38 times; about 709 employees,13,13,2,2026-10-16
+deltafathomrobotics.example,4,cold,"1 visit to SSO, admin or security pages",11,11,6,2026-10-06
+deltafoods.example,5,cold,about 417 employees; hit the query limit 5 times,3,3,3,
+deltagranitemobility.example,9,warm,"about 2,389 employees; 1 pricing page view; 1 visit to SSO, admin or security pages",12,12,4,2026-10-19
+deltagrovesoftware.example,3,cold,hit the query limit 2 times,1,1,1,
+deltahalocloud.example,25,hot,"2 visits to SSO, admin or security pages; about 1,120 employees; 1 pricing page view",3,3,2,2026-10-18
+deltahalonetworks.example,3,cold,usage up 220% on the two weeks before,1,1,1,
+deltaharborsystems.example,12,warm,"about 2,726 employees; hit the query limit 91 times; 4 visits to SSO, admin or security pages",36,36,17,2026-10-21
+deltaindigosoftware.example,2,cold,usage up 323% on the two weeks before,2,2,1,
+deltairissystems.example,10,warm,"about 3,503 employees; hit the query limit 22 times",10,10,5,
+deltalarkbio.example,6,cold,"about 469 employees; 1 visit to SSO, admin or security pages",10,10,4,2026-09-19
+deltalarkcloud.example,2,cold,,3,2,1,
+deltalearning.example,5,cold,about 539 employees,2,2,1,
+deltalogistics.example,3,cold,,1,1,1,
+deltalumenfoods.example,7,warm,about 728 employees; hit the query limit 19 times; 1 pricing page view,11,10,4,2026-09-14
+deltamonarchmedia.example,4,cold,,7,6,3,
+deltanetworks.example,2,cold,,3,3,2,
+deltaopalfoods.example,4,cold,hit the query limit 16 times,9,9,3,
+deltapolarislogistics.example,10,warm,"about 2,600 employees; usage up 580% on the two weeks before",1,1,1,
+deltaquillbio.example,5,cold,hit the query limit 64 times,21,21,4,2026-10-08
+deltaquillmobility.example,9,warm,"usage up 780% on the two weeks before; about 1,160 employees",1,1,1,
+deltaresearch.example,3,cold,created 1 API key,3,3,1,
+deltarobotics.example,4,cold,,1,1,1,
+deltasecurity.example,9,warm,"1 visit to SSO, admin or security pages",2,2,1,2026-10-09
+deltasierradata.example,8,warm,created 2 API keys; hit the query limit 28 times,17,17,5,2026-10-03
+deltasoftware.example,2,cold,,4,4,3,
+deltastudio.example,3,cold,,3,3,3,
+deltasystems.example,3,cold,,3,3,1,
+deltaumbercapital.example,7,warm,"1 visit to SSO, admin or security pages; about 337 employees",3,3,2,2026-10-13
+deltaumberlogistics.example,3,cold,,4,4,2,
+deltaumberresearch.example,9,warm,created 2 API keys; hit the query limit 34 times; about 262 employees,19,19,8,2026-10-13
+deltavertexanalytics.example,8,warm,about 965 employees; hit the query limit 34 times,18,17,7,2026-10-04
+deltawillowlogistics.example,4,cold,about 508 employees,6,6,3,
+deltayarrowfoods.example,2,cold,usage up 200% on the two weeks before,1,2,1,
+driftacmehealth.example,4,cold,,2,2,1,
+driftanalytics.example,3,cold,,1,1,1,
+driftaspensoftware.example,6,cold,about 498 employees; hit the query limit 17 times; 1 pricing page view,10,10,3,2026-10-10
+driftbeaconresearch.example,2,cold,,2,2,1,
+driftbeaconstudio.example,12,warm,"about 2,683 employees; hit the query limit 27 times; 1 visit to SSO, admin or security pages",12,11,4,2026-09-22
+driftbio.example,2,cold,usage up 140% on the two weeks before,1,2,1,
+driftcapital.example,4,cold,created 1 API key; hit the query limit 18 times,9,9,2,
+driftcloud.example,3,cold,hit the query limit 11 times,6,6,3,
+driftdata.example,4,cold,,2,2,2,
+driftfathomlearning.example,7,warm,created 1 API key; about 450 employees,8,8,2,
+driftflintmedia.example,9,warm,"about 1,530 employees; hit the query limit 16 times; 1 visit to SSO, admin or security pages",8,8,4,2026-10-24
+driftgranitepartners.example,3,cold,,3,3,2,
+driftgrovepartners.example,5,cold,created 1 API key; hit the query limit 6 times,3,3,2,
+drifthalodata.example,6,cold,about 535 employees; hit the query limit 16 times,7,7,2,
+driftharbormobility.example,15,hot,hit the query limit 32 times; created 2 API keys; about 461 employees,10,10,1,2026-09-30
+drifthealth.example,8,warm,"about 1,975 employees; hit the query limit 4 times",2,2,1,
+driftkeelmedia.example,3,cold,,1,1,1,
+driftlabs.example,11,warm,"about 1,077 employees; hit the query limit 3 times",1,1,1,
+driftlarklabs.example,6,cold,"about 473 employees; 1 visit to SSO, admin or security pages",6,6,2,2026-09-29
+driftlearning.example,74,hot,"2 visits to SSO, admin or security pages; about 1,148 employees; hit the query limit 3 times",1,1,1,2026-09-30
+driftlogistics.example,1,cold,usage up 200% on the two weeks before,1,1,1,
+driftlumenanalytics.example,5,cold,created 1 API key,8,8,2,
+driftlumenstudio.example,4,cold,,2,2,1,
+driftmedia.example,9,warm,"about 1,195 employees; created 1 API key",12,12,3,
+driftmobility.example,4,cold,,6,5,3,
+driftnetworks.example,17,hot,"hit the query limit 36 times; about 2,185 employees; 1 visit to SSO, admin or security pages",9,9,2,2026-10-18
+driftnimbushealth.example,5,cold,about 635 employees,2,2,1,
+driftnorthresearch.example,5,cold,about 661 employees,6,5,4,
+driftpartners.example,7,warm,created 1 API key; hit the query limit 10 times; about 370 employees,5,5,2,
+driftsecurity.example,2,cold,,1,1,1,
+driftstudio.example,49,hot,"created 13 API keys; 29 visits to SSO, admin or security pages; about 1,154 employees",70,70,29,2026-10-26
+driftsystems.example,7,warm,about 630 employees; 1 pricing page view; hit the query limit 10 times,6,6,1,2026-10-26
+driftyarrowhealth.example,5,cold,about 641 employees,2,2,2,
+echoanalytics.example,16,hot,"2 pricing page views; 1 visit to SSO, admin or security pages; usage up 304% on the two weeks before",3,3,3,2026-10-23
+echoaspensystems.example,4,cold,hit the query limit 11 times,5,5,3,
+echocobaltpartners.example,1,cold,,2,2,1,
+echodata.example,6,cold,about 638 employees; hit the query limit 2 times,1,1,1,
+echodeltapartners.example,10,warm,"usage up 980% on the two weeks before; 1 visit to SSO, admin or security pages; created 1 API key",4,4,2,2026-10-25
+echodriftenergy.example,4,cold,,3,3,1,
+echoharbordata.example,5,cold,about 962 employees; usage up 180% on the two weeks before,1,1,1,
+echohealth.example,2,cold,,1,1,1,
+echoindigomobility.example,4,cold,about 533 employees,3,3,2,
+echoirisnetworks.example,7,warm,"1 visit to SSO, admin or security pages; 1 pricing page view",7,7,3,2026-10-02
+echojuniperlegal.example,5,cold,hit the query limit 5 times,2,2,1,
+echokestrelnetworks.example,2,cold,hit the query limit 2 times,1,1,1,
+echolabs.example,2,cold,,1,0,1,
+echolearning.example,6,cold,hit the query limit 15 times; created 1 API key,5,5,2,
+echolegal.example,6,cold,about 860 employees; usage up 223% on the two weeks before,7,8,2,
+echologistics.example,3,cold,usage up 150% on the two weeks before,1,1,1,
+echomesastudio.example,5,cold,,1,0,1,
+echomobility.example,10,warm,"hit the query limit 28 times; created 1 API key; 1 visit to SSO, admin or security pages",8,8,2,2026-10-15
+echonimbusbio.example,3,cold,usage up 250% on the two weeks before,1,1,1,
+echoonyxdata.example,2,cold,,1,1,1,
+echoresearch.example,9,warm,about 805 employees; hit the query limit 19 times; 1 pricing page view,7,7,4,2026-09-09
+echorobotics.example,8,warm,usage up 1650% on the two weeks before,4,4,3,
+echosierraanalytics.example,9,warm,"about 2,293 employees; hit the query limit 2 times",1,1,1,
+echostudio.example,5,cold,usage up 715% on the two weeks before; created 1 API key,3,3,2,
+echotidalanalytics.example,3,cold,hit the query limit 16 times,8,8,2,
+echotidalsoftware.example,5,cold,"about 1,272 employees",2,2,1,
+echovertexmobility.example,5,cold,hit the query limit 2 times,1,1,1,
+echovertexstudio.example,2,cold,usage up 295% on the two weeks before,4,4,3,
+emberaspenanalytics.example,15,hot,usage up 1600% on the two weeks before; about 816 employees,3,3,1,
+emberaspenlogistics.example,7,warm,"1 visit to SSO, admin or security pages; hit the query limit 7 times",3,3,2,2026-09-17
+emberbio.example,3,cold,,2,2,1,
+embercapital.example,4,cold,,2,1,1,
+emberdata.example,3,cold,,1,1,1,
+emberdriftanalytics.example,2,cold,usage up 300% on the two weeks before,1,1,1,
+emberenergy.example,8,warm,"about 1,422 employees; hit the query limit 6 times",3,3,3,
+emberfathomresearch.example,4,cold,usage up 600% on the two weeks before; created 1 API key,1,1,1,
+emberfathomsystems.example,8,warm,"about 1,553 employees; 1 visit to SSO, admin or security pages",10,9,5,2026-09-19
+emberfoods.example,2,cold,usage up 154% on the two weeks before,1,1,1,
+embergranitelabs.example,6,cold,"hit the query limit 15 times; 1 visit to SSO, admin or security pages",6,6,2,2026-10-24
+embergranitesecurity.example,5,cold,hit the query limit 26 times; 1 pricing page view,13,13,5,2026-09-16
+embergranitesoftware.example,7,warm,"about 1,788 employees; created 1 API key",1,1,1,
+emberhealth.example,4,cold,about 373 employees,1,1,1,
+emberindigosecurity.example,4,cold,,2,2,1,
+emberjunipernetworks.example,6,cold,hit the query limit 53 times; about 312 employees,24,24,8,2026-10-11
+emberkeelfoods.example,6,cold,about 898 employees; usage up 352% on the two weeks before,5,5,4,
+emberkeellogistics.example,7,warm,hit the query limit 34 times; about 446 employees,12,11,3,
+emberkestrelsoftware.example,19,hot,"created 3 API keys; about 751 employees; 9 visits to SSO, admin or security pages",42,42,15,2026-10-25
+emberlarkfoods.example,10,warm,"hit the query limit 19 times; 1 visit to SSO, admin or security pages; 1 pricing page view",5,5,2,2026-10-20
+emberlarksystems.example,4,cold,,14,14,3,2026-10-17
+emberlearning.example,3,cold,usage up 440% on the two weeks before,1,1,1,
+emberlegal.example,6,cold,about 819 employees; hit the query limit 2 times,1,1,1,
+embermedia.example,2,cold,,1,1,1,
+embermobility.example,4,cold,about 254 employees,3,2,3,
+embernetworks.example,5,cold,about 314 employees; 1 pricing page view,7,8,3,2026-10-19
+embernorthsoftware.example,8,warm,"hit the query limit 41 times; about 398 employees; 2 visits to SSO, admin or security pages",15,15,5,2026-10-18
+emberonyxcloud.example,5,cold,created 1 API key; hit the query limit 12 times,6,6,3,
+emberpartners.example,3,cold,,3,3,1,
+emberrobotics.example,3,cold,,3,3,1,
+embersecurity.example,3,cold,usage up 150% on the two weeks before,1,1,1,
+embersierralearning.example,3,cold,,2,2,1,
+embersystems.example,5,cold,hit the query limit 8 times,2,2,1,
+embertidallabs.example,3,cold,,14,14,7,
+embertidallegal.example,6,cold,"about 650 employees; 1 visit to SSO, admin or security pages",6,6,5,2026-10-05
+embertidalsoftware.example,3,cold,,3,2,2,
+emberumbernetworks.example,6,cold,hit the query limit 23 times,7,7,1,
+embervertexhealth.example,2,cold,,2,2,1,
+emberwillowcapital.example,4,cold,hit the query limit 7 times,3,3,2,
+emberwillowenergy.example,9,warm,"created 1 API key; 1 visit to SSO, admin or security pages; 1 pricing page view",5,5,3,2026-09-19
+emberyarrowbio.example,8,warm,"created 2 API keys; 1 visit to SSO, admin or security pages; hit the query limit 12 times",7,7,2,2026-10-08
+emberyarrowlegal.example,9,warm,"hit the query limit 14 times; created 1 API key; 1 visit to SSO, admin or security pages",6,6,3,2026-10-13
+fathomanalytics.example,5,cold,hit the query limit 18 times,10,10,5,
+fathombio.example,2,cold,,3,3,1,
+fathomcapital.example,6,cold,about 540 employees,11,11,4,
+fathomcedarpartners.example,3,cold,usage up 233% on the two weeks before,1,1,1,
+fathomcloud.example,3,cold,,1,0,1,
+fathomdriftbio.example,3,cold,,6,6,2,
+fathomemberstudio.example,23,hot,"about 5,126 employees; 1 visit to SSO, admin or security pages; hit the query limit 5 times",2,2,1,2026-10-21
+fathomenergy.example,2,cold,hit the query limit 2 times,1,1,1,
+fathomfathomnetworks.example,8,warm,"about 2,182 employees; hit the query limit 19 times",10,10,5,
+fathomflinthealth.example,2,cold,usage up 180% on the two weeks before,1,1,1,
+fathomgraniteresearch.example,33,hot,"about 4,348 employees; hit the query limit 144 times; created 2 API keys",43,44,18,2026-10-23
+fathomhalosecurity.example,4,cold,hit the query limit 8 times,3,3,1,
+fathomheahq.example,0,cold,,1,1,1,
+fathomirissecurity.example,3,cold,,2,1,2,
+fathomjadelogistics.example,3,cold,,6,6,4,
+fathomlabs.example,10,warm,"hit the query limit 33 times; about 843 employees; 1 visit to SSO, admin or security pages",10,10,1,2026-10-24
+fathomlearning.example,4,cold,usage up 338% on the two weeks before; about 303 employees,3,3,1,
+fathomlogistics.example,3,cold,about 399 employees; usage up 209% on the two weeks before,1,1,1,
+fathomlumensystems.example,5,cold,hit the query limit 14 times,5,5,2,
+fathommedia.example,4,cold,about 771 employees,1,1,1,
+fathommesasoftware.example,21,hot,"about 2,732 employees; 4 visits to SSO, admin or security pages; 4 pricing page views",12,12,4,2026-10-18
+fathommonarchresearch.example,6,cold,about 985 employees,7,6,5,
+fathomopalcloud.example,3,cold,,9,9,4,
+fathomopallearning.example,3,cold,,2,2,1,
+fathomopalsecurity.example,5,cold,about 730 employees; usage up 318% on the two weeks before,2,2,1,
+fathompartners.example,6,cold,"about 477 employees; 1 visit to SSO, admin or security pages",11,11,3,2026-10-18
+fathomredwoodlogistics.example,3,cold,usage up 400% on the two weeks before,2,2,2,
+fathomrobotics.example,4,cold,about 323 employees,7,7,2,
+fathomstudio.example,2,cold,,1,1,1,
+fathomsystems.example,4,cold,hit the query limit 3 times,1,1,1,
+flintanalytics.example,7,warm,"about 1,441 employees",19,19,8,
+flintbeacondata.example,5,cold,hit the query limit 3 times,1,1,1,
+flintbio.example,5,cold,,1,0,1,
+flintcapital.example,7,warm,hit the query limit 6 times; about 335 employees,2,2,2,
+flintcedarresearch.example,3,cold,,1,1,1,
+flintcloud.example,2,cold,,1,1,1,
+flintcobaltlegal.example,20,hot,created 4 API keys; about 972 employees; hit the query limit 120 times,50,50,18,2026-10-18
+flintdata.example,3,cold,hit the query limit 15 times,8,8,3,
+flintfathomlabs.example,9,warm,about 746 employees; created 1 API key; hit the query limit 33 times,15,15,5,
+flintfoods.example,5,cold,about 548 employees,1,1,1,
+flinthalocapital.example,12,warm,"hit the query limit 24 times; about 455 employees; 1 visit to SSO, admin or security pages",6,6,2,2026-10-24
+flintharboranalytics.example,8,warm,created 2 API keys; hit the query limit 16 times,8,8,3,
+flinthealth.example,3,cold,,2,2,1,
+flintindigocapital.example,4,cold,,2,2,2,
+flintjadepartners.example,21,hot,"created 4 API keys; about 1,027 employees; hit the query limit 74 times",29,29,13,2026-10-22
+flintjunipernetworks.example,3,cold,,1,1,1,
+flintlabs.example,9,warm,"about 1,064 employees; 2 pricing page views; 1 visit to SSO, admin or security pages",8,8,5,2026-09-26
+flintlarkpartners.example,3,cold,,1,1,1,
+flintlearning.example,3,cold,hit the query limit 7 times,4,4,1,
+flintlegal.example,7,warm,"hit the query limit 36 times; 2 visits to SSO, admin or security pages; about 296 employees",15,15,5,2026-10-25
+flintlogistics.example,3,cold,,1,1,1,
+flintmobility.example,6,cold,"about 1,216 employees",1,1,1,
+flintmonarchnetworks.example,12,warm,"about 3,876 employees; hit the query limit 33 times",12,12,4,
+flintnetworks.example,6,cold,about 375 employees; usage up 293% on the two weeks before,12,12,6,2026-10-20
+flintpartners.example,4,cold,hit the query limit 9 times,5,5,2,
+flintresearch.example,3,cold,,1,1,1,
+flintrobotics.example,10,warm,about 668 employees; created 1 API key; hit the query limit 41 times,19,19,9,
+flintsecurity.example,3,cold,,3,3,3,
+flintsoftware.example,3,cold,,1,1,1,
+flintstudio.example,10,warm,"about 3,192 employees",17,17,5,2026-10-16
+flinttidalhealth.example,2,cold,usage up 150% on the two weeks before,1,1,1,
+flintyarrowresearch.example,25,hot,"about 2,989 employees; created 4 API keys; hit the query limit 113 times",45,44,14,2026-10-19
+graniteacmelegal.example,8,warm,created 2 API keys,18,18,6,2026-09-16
+graniteanalytics.example,7,warm,created 1 API key; 3 pricing page views; about 262 employees,22,22,8,2026-10-25
+granitebio.example,5,cold,"1 visit to SSO, admin or security pages",11,11,5,2026-10-11
+granitecedarbio.example,18,hot,"about 3,767 employees; created 2 API keys; hit the query limit 29 times",14,14,3,2026-10-17
+granitecloud.example,8,warm,created 1 API key; hit the query limit 13 times; 1 pricing page view,6,6,1,2026-10-20
+granitedata.example,3,cold,,3,3,1,
+granitedriftsoftware.example,4,cold,about 557 employees,4,4,2,
+graniteenergy.example,2,cold,usage up 460% on the two weeks before,5,5,2,
+granitefathomsecurity.example,6,cold,hit the query limit 2 times,1,0,1,
+granitefoods.example,11,warm,"about 3,570 employees; hit the query limit 45 times",25,25,12,2026-10-26
+granitehealth.example,7,warm,about 476 employees; hit the query limit 4 times,2,1,1,
+graniteirishealth.example,4,cold,hit the query limit 3 times,1,1,1,
+granitelarklabs.example,2,cold,,1,1,1,
+granitelogistics.example,7,warm,"about 2,873 employees",2,2,1,
+granitemedia.example,13,hot,"3 visits to SSO, admin or security pages; about 831 employees; hit the query limit 25 times",9,9,2,2026-10-19
+granitemonarchnetworks.example,5,cold,about 575 employees,11,11,3,
+granitenetworks.example,11,warm,about 977 employees; created 1 API key; hit the query limit 35 times,15,15,8,2026-10-05
+granitepartners.example,9,warm,created 2 API keys; hit the query limit 26 times,9,9,3,
+granitequilllearning.example,4,cold,usage up 600% on the two weeks before,1,1,1,
+graniteresearch.example,8,warm,"created 1 API key; about 344 employees; 1 visit to SSO, admin or security pages",7,7,4,2026-10-10
+graniterobotics.example,17,hot,"created 2 API keys; hit the query limit 23 times; 2 visits to SSO, admin or security pages",10,10,6,2026-10-13
+granitesechq.example,1,cold,usage up 542% on the two weeks before,2,2,2,
+granitesecurity.example,27,hot,"about 5,225 employees; created 4 API keys; hit the query limit 68 times",34,34,16,2026-10-25
+granitesoftware.example,2,cold,,3,3,2,
+granitestudio.example,2,cold,,2,1,2,
+granitesystems.example,21,hot,"about 3,118 employees; created 3 API keys; hit the query limit 96 times",34,34,10,2026-10-26
+granitetidallearning.example,4,cold,about 567 employees; usage up 144% on the two weeks before,1,1,1,
+granitevertexsystems.example,19,hot,"9 visits to SSO, admin or security pages; about 1,278 employees; hit the query limit 36 times",15,16,8,2026-10-24
+granitewillowenergy.example,2,cold,,1,1,1,
+graniteyarrowcloud.example,2,cold,,5,4,2,
+graniteyarrowresearch.example,8,warm,hit the query limit 21 times; about 888 employees,7,7,1,
+groveacmebio.example,3,cold,,2,2,1,
+groveacmemobility.example,8,warm,"about 1,848 employees; hit the query limit 12 times",5,5,2,
+groveanalytics.example,6,cold,about 710 employees; hit the query limit 35 times,15,15,5,
+groveaspenpartners.example,8,warm,"about 1,823 employees; usage up 159% on the two weeks before",3,3,2,
+grovebio.example,2,cold,,1,1,1,
+grovebirchcapital.example,3,cold,,3,2,3,
+grovebirchhealth.example,7,warm,hit the query limit 3 times,1,0,1,
+grovecapital.example,6,cold,"about 525 employees; 1 visit to SSO, admin or security pages",7,7,4,2026-10-18
+grovecloud.example,7,warm,about 746 employees; hit the query limit 2 times,1,1,1,
+grovedata.example,6,cold,"1 visit to SSO, admin or security pages",3,3,1,2026-10-14
+grovedeltafoods.example,10,warm,"2 visits to SSO, admin or security pages; created 2 API keys",6,6,2,2026-10-26
+grovedriftnetworks.example,7,warm,created 1 API key; about 315 employees,16,16,9,2026-10-26
+groveenergy.example,28,hot,"about 1,574 employees; created 2 API keys; 6 visits to SSO, admin or security pages",19,19,7,2026-10-26
+grovefathomstudio.example,17,hot,"created 3 API keys; about 1,330 employees; hit the query limit 80 times",37,36,13,2026-10-24
+groveflintresearch.example,4,cold,about 711 employees,1,1,1,
+grovefoods.example,5,cold,hit the query limit 5 times; about 256 employees,3,3,1,
+grovegranitedata.example,3,cold,,4,4,2,
+grovegranitehealth.example,6,cold,created 1 API key; hit the query limit 18 times,10,10,4,
+grovegranitemedia.example,5,cold,"1 visit to SSO, admin or security pages",8,8,3,2026-10-13
+grovehalologistics.example,7,warm,"about 1,873 employees",5,5,3,
+grovejuniperlabs.example,6,warm,created 1 API key; about 312 employees,4,4,2,
+grovekestrelcapital.example,5,cold,,1,0,1,
+grovelabs.example,4,cold,hit the query limit 14 times,5,5,1,
+grovelearning.example,2,cold,,1,1,1,
+grovelegal.example,2,cold,,1,1,1,
+grovelogistics.example,7,warm,created 1 API key; about 469 employees; hit the query limit 20 times,9,9,3,
+grovelumenhealth.example,5,cold,hit the query limit 3 times,1,1,1,
+grovemedia.example,12,warm,"1 visit to SSO, admin or security pages; created 1 API key; hit the query limit 9 times",4,3,2,2026-10-15
+grovemesabio.example,4,cold,hit the query limit 30 times,11,11,2,
+grovemesarobotics.example,2,cold,,1,1,1,
+grovemesastudio.example,4,cold,created 1 API key; hit the query limit 2 times,1,1,1,
+grovemonarchbio.example,4,cold,about 266 employees,2,2,1,
+grovenetworks.example,9,warm,about 753 employees; 1 pricing page view; hit the query limit 5 times,3,3,1,2026-10-12
+grovepartners.example,3,cold,,3,3,2,
+grovequillpartners.example,6,cold,hit the query limit 3 times,1,1,1,
+groveredwoodstudio.example,2,cold,usage up 179% on the two weeks before,3,3,1,
+groverobotics.example,2,cold,,2,2,1,
+grovesoftware.example,2,cold,,2,2,1,
+grovestudio.example,5,cold,usage up 360% on the two weeks before,1,1,1,
+grovesystems.example,5,cold,"hit the query limit 16 times; 1 visit to SSO, admin or security pages",8,7,3,2026-09-20
+grovetidalbio.example,5,cold,"1 visit to SSO, admin or security pages; hit the query limit 9 times",4,4,1,2026-10-10
+groveumberfoods.example,2,cold,,1,1,1,
+grovewillowsoftware.example,4,cold,hit the query limit 4 times,2,2,1,
+haloacmepartners.example,5,cold,created 1 API key; hit the query limit 12 times,7,7,4,
+halobio.example,6,cold,hit the query limit 3 times,1,0,1,
+halocloud.example,2,cold,,1,1,1,
+halocobalthealth.example,6,cold,hit the query limit 9 times; about 265 employees,3,3,2,
+halocobaltlegal.example,3,cold,about 330 employees; usage up 168% on the two weeks before,3,3,1,
+halodata.example,1,cold,,1,1,1,
+halodriftresearch.example,3,cold,usage up 480% on the two weeks before,1,1,1,
+haloechosecurity.example,3,cold,,8,8,4,
+haloemberanalytics.example,3,cold,hit the query limit 2 times,1,1,1,
+halograniteanalytics.example,10,warm,"about 1,457 employees; hit the query limit 122 times",53,53,19,2026-10-19
+halogranitehealth.example,3,cold,usage up 440% on the two weeks before,1,1,1,
+halohalosystems.example,2,cold,usage up 308% on the two weeks before,2,2,2,
+haloharborbio.example,4,cold,1 pricing page view,6,6,4,2026-09-28
+haloharborenergy.example,6,cold,1 pricing page view; about 281 employees,2,2,2,2026-10-02
+halohealth.example,9,warm,about 886 employees; hit the query limit 45 times,18,17,5,2026-09-02
+haloirispartners.example,2,cold,,3,3,2,
+halojadedata.example,2,cold,,2,2,1,
+halokestreldata.example,3,cold,,4,4,4,
+halolearning.example,4,cold,usage up 157% on the two weeks before,7,7,6,
+halolegal.example,2,cold,usage up 200% on the two weeks before,1,1,1,
+halomedia.example,2,cold,,1,0,1,
+halomesafoods.example,9,warm,"about 1,064 employees; hit the query limit 9 times",3,3,1,
+halomobility.example,9,warm,about 498 employees; created 1 API key; hit the query limit 38 times,20,19,8,2026-10-24
+halonetworks.example,7,warm,about 839 employees; hit the query limit 2 times; usage up 184% on the two weeks before,1,1,1,
+halonimbusdata.example,8,warm,"about 1,013 employees; hit the query limit 2 times; usage up 269% on the two weeks before",1,1,1,
+halonimbusmedia.example,12,warm,"about 1,052 employees; created 2 API keys; hit the query limit 36 times",19,18,11,2026-10-07
+halonimbusrobotics.example,5,cold,about 774 employees,6,6,3,
+halonorthsecurity.example,1,cold,,1,1,1,
+halopartners.example,1,cold,,1,1,1,
+haloquillsoftware.example,2,cold,,1,1,1,
+haloredwooddata.example,3,cold,hit the query limit 4 times,2,2,1,
+haloresearch.example,4,cold,about 304 employees,1,1,1,
+halosecurity.example,4,cold,about 557 employees,1,1,1,
+halostudio.example,5,cold,about 428 employees,5,4,2,
+halosystems.example,2,cold,,1,2,1,
+halotidallabs.example,4,cold,hit the query limit 18 times; 1 pricing page view,8,8,2,2026-10-16
+halowillowlegal.example,5,cold,created 1 API key,13,12,6,
+halozephyrsystems.example,3,cold,about 258 employees,4,3,2,
+harboranalytics.example,2,cold,,1,2,1,
+harboraspenlabs.example,2,cold,,1,1,1,
+harborbeaconrobotics.example,3,cold,,1,1,1,
+harborbio.example,9,warm,"about 1,017 employees; hit the query limit 5 times",2,2,2,
+harborcapital.example,2,cold,,2,2,1,
+harborcloud.example,27,hot,"about 3,319 employees; hit the query limit 45 times; 4 visits to SSO, admin or security pages",13,13,3,2026-10-22
+harbordata.example,5,cold,created 1 API key; hit the query limit 8 times,4,4,2,
+harborechosystems.example,23,hot,"2 visits to SSO, admin or security pages; hit the query limit 5 times; about 316 employees",2,2,2,2026-10-24
+harborenergy.example,3,cold,,1,1,1,
+harborflintlogistics.example,6,cold,hit the query limit 9 times; about 425 employees,4,4,1,
+harborfoods.example,19,hot,"about 1,962 employees; hit the query limit 41 times; 4 pricing page views",15,15,7,2026-10-26
+harborgraniteenergy.example,6,cold,about 432 employees; hit the query limit 15 times; 1 pricing page view,8,8,3,2026-10-03
+harborgranitenetworks.example,9,warm,"about 2,281 employees; hit the query limit 37 times",23,22,12,2026-10-19
+harborhalosoftware.example,4,cold,about 312 employees; hit the query limit 34 times,20,20,4,
+harborhealth.example,3,cold,,2,2,2,
+harborindigohealth.example,4,cold,usage up 331% on the two weeks before; about 313 employees,3,3,2,
+harboririsanalytics.example,4,cold,hit the query limit 8 times,4,4,2,
+harborjadeanalytics.example,1,cold,,1,1,1,
+harborlabs.example,2,cold,,1,1,1,
+harborlegal.example,4,cold,hit the query limit 12 times,6,6,3,
+harborlogistics.example,5,cold,about 310 employees; hit the query limit 20 times,11,11,8,
+harbormedia.example,5,cold,usage up 560% on the two weeks before; about 488 employees,1,1,1,
+harbormobility.example,3,cold,hit the query limit 14 times,6,6,1,
+harbormonarchpartners.example,6,cold,about 486 employees; hit the query limit 20 times,10,10,5,
+harbornetworks.example,9,warm,hit the query limit 3 times; about 800 employees,1,1,1,
+harbornimbussoftware.example,5,cold,about 412 employees; hit the query limit 37 times,21,21,8,
+harbornorthfoods.example,2,cold,,2,2,2,
+harborpartners.example,4,cold,,1,0,1,
+harborresearch.example,23,hot,hit the query limit 106 times; created 4 API keys; 3 pricing page views,21,21,3,2026-10-15
+harborsecurity.example,5,cold,hit the query limit 30 times,11,11,2,
+harborsoftware.example,7,warm,"about 1,701 employees; hit the query limit 33 times",21,20,6,
+harborsystems.example,5,cold,about 653 employees; usage up 340% on the two weeks before,1,1,1,
+indigoacmebio.example,7,warm,hit the query limit 18 times; about 665 employees,6,6,2,
+indigoacmehealth.example,7,warm,hit the query limit 34 times; about 306 employees,10,10,2,
+indigoanalytics.example,5,cold,usage up 1080% on the two weeks before,2,2,1,
+indigoaspensecurity.example,1,cold,,2,2,1,
+indigocloud.example,2,cold,,7,7,2,
+indigodata.example,4,cold,,1,1,1,
+indigodriftmobility.example,7,warm,"1 visit to SSO, admin or security pages; hit the query limit 7 times; usage up 174% on the two weeks before",3,3,3,2026-09-08
+indigoemberhealth.example,8,warm,"about 1,057 employees; created 1 API key",2,2,1,
+indigogranitelogistics.example,6,cold,hit the query limit 3 times,1,1,1,
+indigogrovelearning.example,7,warm,"about 2,635 employees",3,3,2,
+indigohalologistics.example,6,cold,about 701 employees,8,7,6,
+indigohalorobotics.example,27,hot,"hit the query limit 68 times; 8 visits to SSO, admin or security pages; about 668 employees",19,19,5,2026-10-26
+indigohalosystems.example,6,cold,"about 1,017 employees",6,6,3,
+indigohealth.example,3,cold,,1,1,1,
+indigoindigodata.example,2,cold,,2,2,2,
+indigokeellabs.example,11,warm,created 2 API keys; about 583 employees; hit the query limit 46 times,22,22,6,2026-10-11
+indigolabs.example,5,cold,about 572 employees,8,8,2,
+indigolearning.example,34,hot,"about 3,682 employees; hit the query limit 78 times; 5 visits to SSO, admin or security pages",19,19,6,2026-10-26
+indigolegal.example,8,warm,"about 1,529 employees; hit the query limit 10 times",5,5,3,
+indigologistics.example,2,cold,,1,1,1,
+indigomedia.example,4,cold,,3,3,2,
+indigomobility.example,8,warm,"about 703 employees; 2 visits to SSO, admin or security pages; hit the query limit 24 times",12,12,2,2026-10-24
+indigomonarchcloud.example,8,warm,"about 1,110 employees; 1 visit to SSO, admin or security pages",8,8,5,2026-10-18
+indigomonarchpartners.example,6,cold,created 1 API key; hit the query limit 11 times,5,5,2,
+indigonetworks.example,2,cold,,4,3,1,
+indigonorthsystems.example,4,cold,created 1 API key; 1 pricing page view,12,12,7,2026-09-06
+indigoonyxresearch.example,7,warm,created 1 API key; about 374 employees,26,25,12,2026-09-05
+indigopartners.example,2,cold,,1,1,1,
+indigoresearch.example,17,hot,"about 4,912 employees; hit the query limit 56 times; 5 pricing page views",24,24,9,2026-10-21
+indigosecurity.example,2,cold,hit the query limit 7 times,3,3,2,
+indigostudio.example,7,warm,hit the query limit 3 times; about 377 employees,1,1,1,
+indigowillowfoods.example,8,warm,created 3 API keys; 1 pricing page view,9,9,4,2026-10-23
+indigoyarrowsystems.example,2,cold,hit the query limit 7 times,4,4,1,
+indigozephyrlabs.example,3,cold,,5,4,3,
+irisbeaconsystems.example,12,warm,created 3 API keys; about 791 employees; hit the query limit 45 times,24,24,7,2026-10-26
+irisbio.example,3,cold,,6,5,3,
+irisbirchstudio.example,2,cold,,1,1,1,
+iriscapital.example,16,hot,1 pricing page view; hit the query limit 2 times; about 253 employees,1,1,1,2026-10-06
+iriscedarhealth.example,3,cold,usage up 164% on the two weeks before,4,4,3,
+iriscloud.example,3,cold,usage up 286% on the two weeks before,2,2,1,
+irisdata.example,6,cold,about 818 employees; hit the query limit 2 times,1,1,1,
+irisdathq.example,1,cold,,1,1,1,
+irisenergy.example,8,warm,"hit the query limit 30 times; 1 visit to SSO, admin or security pages",8,8,3,2026-10-17
+irisflintlearning.example,12,warm,"about 3,405 employees; hit the query limit 17 times",7,7,2,
+irisgranitecloud.example,3,cold,,1,1,1,
+irisgranitepartners.example,2,cold,,3,3,2,
+irisgrovesoftware.example,6,cold,hit the query limit 5 times; about 257 employees,2,2,2,
+irisharborlabs.example,2,cold,,1,1,1,
+irisjadebio.example,3,cold,,2,2,1,
+irisjaderobotics.example,4,cold,about 459 employees; usage up 162% on the two weeks before,2,2,1,
+iriskestrelresearch.example,19,hot,"hit the query limit 33 times; 3 visits to SSO, admin or security pages; about 578 employees",9,9,4,2026-10-20
+irislabs.example,21,hot,"created 3 API keys; about 1,459 employees; hit the query limit 78 times",22,22,8,2026-10-17
+irislearning.example,3,cold,,3,3,1,
+irislegal.example,7,warm,hit the query limit 40 times; about 411 employees; 2 pricing page views,18,18,5,2026-10-25
+irislogistics.example,6,cold,"about 1,539 employees; usage up 200% on the two weeks before",1,1,1,
+irislumendata.example,16,hot,"about 1,777 employees; created 3 API keys; hit the query limit 50 times",26,26,11,2026-10-08
+irismedia.example,2,cold,,2,1,1,
+irismobility.example,7,warm,4 pricing page views; hit the query limit 22 times,10,10,3,2026-10-25
+irismonarchmobility.example,12,warm,"about 1,622 employees; created 2 API keys; hit the query limit 12 times",7,7,2,
+irisnetworks.example,6,cold,"2 visits to SSO, admin or security pages",9,9,4,2026-10-09
+irisopalsystems.example,6,cold,hit the query limit 15 times; about 411 employees,6,6,2,
+irispolarisanalytics.example,1,cold,,1,1,1,
+irisquillsoftware.example,2,cold,,2,2,1,
+irisredwoodrobotics.example,2,cold,,4,4,1,
+irisredwoodsoftware.example,4,cold,about 409 employees,3,3,2,
+irisredwoodsystems.example,5,cold,hit the query limit 20 times; about 346 employees,8,8,3,
+irisrobotics.example,3,cold,,3,3,2,
+irissecurity.example,3,cold,hit the query limit 8 times,5,5,2,
+irissierracloud.example,4,cold,about 270 employees,7,7,2,
+irissoftware.example,26,hot,"about 2,083 employees; created 3 API keys; 7 visits to SSO, admin or security pages",28,27,7,2026-10-25
+irisstudio.example,4,cold,hit the query limit 11 times,5,5,2,
+irissystems.example,10,warm,"created 3 API keys; 3 pricing page views; 2 visits to SSO, admin or security pages",18,18,12,2026-10-17
+iristidalhealth.example,3,cold,usage up 450% on the two weeks before,5,5,2,
+iristidalresearch.example,10,warm,created 2 API keys; about 811 employees; hit the query limit 39 times,22,22,7,2026-09-01
+iriszephyrlegal.example,5,cold,about 624 employees,16,16,8,
+jadeacmelearning.example,5,cold,about 745 employees; usage up 213% on the two weeks before,2,2,1,
+jadeanalytics.example,2,cold,,4,4,1,
+jadebio.example,4,cold,hit the query limit 2 times,1,1,1,
+jadebirchpartners.example,48,hot,"7 visits to SSO, admin or security pages; created 4 API keys; hit the query limit 46 times",13,13,3,2026-10-21
+jadecapital.example,6,cold,about 570 employees; hit the query limit 6 times,3,3,1,
+jadecedarenergy.example,4,cold,about 274 employees,6,6,1,
+jadecobaltpartners.example,5,cold,about 425 employees; 1 pricing page view,5,5,3,2026-09-25
+jadefathomrobotics.example,3,cold,,1,1,1,
+jadegrovesecurity.example,3,cold,,3,3,2,
+jadehalomedia.example,1,cold,,1,1,1,
+jadehealth.example,4,cold,about 532 employees,1,1,1,
+jadejadelabs.example,3,cold,hit the query limit 2 times,1,1,1,
+jadejadestudio.example,5,cold,about 653 employees,3,3,1,
+jadejuniperfoods.example,6,cold,about 832 employees,4,4,2,
+jadejunipersoftware.example,3,cold,,1,1,1,
+jadekestrellabs.example,1,cold,,2,2,2,
+jadelegal.example,3,cold,about 253 employees,1,1,1,
+jadelogistics.example,2,cold,,2,2,1,
+jademedia.example,3,cold,,1,2,1,
+jademesalabs.example,3,cold,usage up 340% on the two weeks before,1,1,1,
+jademobility.example,4,cold,"1 visit to SSO, admin or security pages",2,2,2,2026-10-24
+jadenetworks.example,5,cold,created 1 API key; hit the query limit 6 times,3,3,1,
+jadenimbuscapital.example,21,hot,"about 2,403 employees; hit the query limit 33 times; 3 visits to SSO, admin or security pages",9,9,2,2026-10-17
+jadenimbusenergy.example,5,cold,about 823 employees; usage up 157% on the two weeks before,1,1,1,
+jadenimbushealth.example,2,cold,,1,1,1,
+jadenorthmobility.example,9,warm,"hit the query limit 134 times; 4 visits to SSO, admin or security pages",31,32,5,2026-10-21
+jadeonyxcloud.example,8,warm,about 708 employees; created 1 API key; 1 pricing page view,7,7,6,2026-09-29
+jadeonyxmobility.example,6,cold,about 834 employees,3,3,2,
+jadepartners.example,14,hot,"about 1,705 employees; created 1 API key; hit the query limit 69 times",31,31,14,2026-10-21
+jadepolarishealth.example,4,cold,usage up 280% on the two weeks before; about 322 employees,1,1,1,
+jaderedwoodlogistics.example,3,cold,usage up 270% on the two weeks before,4,4,1,
+jaderedwoodmobility.example,8,warm,"about 1,550 employees; 2 visits to SSO, admin or security pages",22,21,12,2026-10-11
+jaderesearch.example,3,cold,,5,5,1,
+jadesierrasystems.example,3,cold,,4,4,2,
+jadesoftware.example,4,cold,hit the query limit 2 times,1,1,1,
+jadestudio.example,3,cold,hit the query limit 11 times,4,4,2,
+jadetidallabs.example,2,cold,,6,6,6,
+jadeumbersoftware.example,6,cold,"about 1,523 employees",1,1,1,
+jadewillowresearch.example,4,cold,about 485 employees,6,7,3,
+jadeyarrowenergy.example,5,cold,about 718 employees,1,1,1,
+jadezephyrlegal.example,5,cold,hit the query limit 10 times,3,3,1,
+juniperacmebio.example,6,cold,hit the query limit 34 times; about 399 employees,13,13,4,
+juniperacmemobility.example,10,warm,"created 2 API keys; 2 visits to SSO, admin or security pages; about 363 employees",9,10,4,2026-10-19
+juniperacmepartners.example,4,cold,hit the query limit 5 times,3,3,2,
+juniperaspenanalytics.example,5,cold,about 591 employees,4,3,3,
+juniperaspenlogistics.example,3,cold,,1,1,1,
+juniperbeaconsoftware.example,7,warm,"about 1,284 employees",27,26,13,2026-10-22
+juniperbio.example,6,cold,about 669 employees; hit the query limit 4 times,2,2,1,
+juniperbirchlearning.example,9,warm,"about 2,085 employees; hit the query limit 22 times",9,9,3,
+junipercapital.example,4,cold,usage up 380% on the two weeks before,2,2,1,
+junipercedarlabs.example,6,cold,"3 visits to SSO, admin or security pages",6,6,4,2026-10-24
+junipercedarnetworks.example,2,cold,,1,1,1,
+junipercloud.example,7,warm,about 579 employees; created 1 API key; hit the query limit 5 times,3,3,1,
+junipercobaltlogistics.example,22,hot,created 5 API keys; hit the query limit 128 times; about 435 employees,32,32,8,2026-10-26
+juniperdeltasoftware.example,6,cold,created 1 API key; hit the query limit 30 times,15,15,4,
+juniperemberlegal.example,8,warm,"about 1,512 employees; 1 pricing page view",4,4,2,2026-09-20
+juniperenergy.example,5,cold,"about 1,556 employees",5,6,3,
+juniperfathomhealth.example,4,cold,,1,1,1,
+juniperflintsystems.example,2,cold,,2,2,2,
+junipergroverobotics.example,22,hot,"about 1,740 employees; hit the query limit 79 times; created 1 API key",25,25,9,2026-10-13
+junipergrovesystems.example,6,cold,hit the query limit 22 times; about 322 employees,9,9,2,
+juniperhealth.example,5,cold,,1,0,1,
+junipeririscapital.example,7,warm,about 696 employees; 4 pricing page views,22,21,9,2026-10-07
+juniperjuniperbio.example,3,cold,usage up 188% on the two weeks before,4,4,2,
+juniperkeelstudio.example,4,cold,about 306 employees,8,9,6,
+juniperlegal.example,5,cold,hit the query limit 2 times; usage up 171% on the two weeks before,1,1,1,
+juniperlogistics.example,2,cold,,1,1,1,
+juniperlumensystems.example,8,warm,"hit the query limit 15 times; 1 visit to SSO, admin or security pages",5,5,1,2026-10-17
+junipermedia.example,3,cold,,9,9,3,
+junipermesastudio.example,2,cold,,3,3,1,
+junipermobility.example,4,cold,created 1 API key,7,7,5,
+junipermonarchfoods.example,4,cold,about 255 employees,2,1,1,
+junipermonarchstudio.example,13,hot,"about 1,613 employees; created 1 API key; hit the query limit 52 times",25,25,8,2026-10-26
+junipernetworks.example,4,cold,usage up 640% on the two weeks before,1,1,1,
+junipernorthpartners.example,2,cold,,4,4,3,
+juniperpartners.example,9,warm,about 912 employees; created 1 API key; usage up 281% on the two weeks before,3,4,1,
+juniperresearch.example,5,cold,created 1 API key,16,15,10,
+junipersecurity.example,6,cold,"about 1,103 employees",1,1,1,
+juniperstudio.example,6,cold,"about 1,469 employees",3,3,3,
+juniperstuhq.example,1,cold,,3,3,2,
+junipersystems.example,5,cold,2 pricing page views; hit the query limit 14 times,7,7,3,2026-10-25
+juniperzephyrlegal.example,5,cold,about 572 employees,8,7,5,
+keelaspenbio.example,3,cold,,8,8,3,
+keelbio.example,2,cold,hit the query limit 5 times,2,2,2,
+keelcloud.example,3,cold,usage up 320% on the two weeks before,1,1,1,
+keeldeltamedia.example,3,cold,,4,4,2,
+keeldeltarobotics.example,8,warm,about 821 employees; 3 pricing page views; hit the query limit 16 times,10,10,4,2026-10-18
+keelechohealth.example,14,hot,"2 visits to SSO, admin or security pages; 2 pricing page views; about 572 employees",6,6,2,2026-10-18
+keelecholegal.example,2,cold,usage up 160% on the two weeks before,2,2,2,
+keelfathomsecurity.example,3,cold,hit the query limit 7 times,4,4,2,
+keelflintnetworks.example,9,warm,"about 1,671 employees; 1 pricing page view; hit the query limit 9 times",5,5,2,2026-09-21
+keelflintstudio.example,29,hot,"created 8 API keys; about 4,311 employees; hit the query limit 96 times",48,48,17,2026-10-25
+keelfoods.example,21,hot,"created 6 API keys; about 1,220 employees; hit the query limit 124 times",62,61,24,2026-10-23
+keelgrovefoods.example,9,warm,"hit the query limit 58 times; 3 visits to SSO, admin or security pages; 2 pricing page views",15,15,3,2026-10-22
+keelgrovelabs.example,2,cold,,4,4,2,
+keelharbormobility.example,4,cold,about 272 employees,5,5,3,
+keelindigolabs.example,13,hot,"hit the query limit 22 times; about 1,091 employees; 2 pricing page views",7,7,2,2026-10-04
+keeljuniperlearning.example,5,cold,"1 visit to SSO, admin or security pages; hit the query limit 11 times",7,7,3,2026-09-12
+keelkeelsystems.example,2,cold,created 1 API key,4,4,2,
+keellarklabs.example,20,hot,"hit the query limit 48 times; 4 visits to SSO, admin or security pages; created 1 API key",13,13,3,2026-10-15
+keellearning.example,5,cold,about 651 employees,7,7,3,
+keellegal.example,8,warm,"hit the query limit 15 times; 1 visit to SSO, admin or security pages; about 364 employees",6,6,1,2026-10-07
+keellogistics.example,3,cold,,2,2,1,
+keellumencloud.example,4,cold,about 316 employees,3,3,2,
+keelmedia.example,3,cold,usage up 222% on the two weeks before,2,2,2,
+keelmesanetworks.example,10,warm,"about 2,464 employees; hit the query limit 21 times; 1 pricing page view",10,10,4,2026-09-24
+keelmobility.example,4,cold,,5,5,2,
+keelmonarchlegal.example,2,cold,,2,2,1,
+keelnetworks.example,5,cold,about 657 employees; usage up 150% on the two weeks before,1,1,1,
+keelnimbusfoods.example,5,cold,about 421 employees; 1 pricing page view,7,7,3,2026-10-01
+keelnimbuspartners.example,4,cold,,4,2,3,
+keelpartners.example,5,cold,created 1 API key,4,4,2,
+keelpolariscloud.example,2,cold,,3,3,2,
+keelquillnetworks.example,6,cold,"created 1 API key; 2 visits to SSO, admin or security pages; hit the query limit 18 times",10,10,2,2026-10-18
+keelredwoodsystems.example,8,warm,"about 3,350 employees",3,2,1,
+keelresearch.example,3,cold,"1 visit to SSO, admin or security pages",4,4,3,2026-10-08
+keelsecurity.example,2,cold,,1,1,1,
+keelsoftware.example,3,cold,,1,1,1,
+keelstudio.example,2,cold,,2,2,1,
+keelumbercapital.example,1,cold,,1,1,1,
+keelvertexlearning.example,5,cold,about 386 employees; hit the query limit 7 times,4,4,2,
+keelvertexmedia.example,6,cold,"about 360 employees; hit the query limit 16 times; 1 visit to SSO, admin or security pages",9,9,3,2026-10-10
+keelwillowhealth.example,2,cold,,2,2,1,
+kestrelacmeresearch.example,3,cold,usage up 320% on the two weeks before,1,1,1,
+kestrelanalytics.example,5,cold,hit the query limit 5 times,2,2,2,
+kestrelaspenbio.example,6,cold,about 857 employees,13,13,7,
+kestrelbio.example,4,cold,hit the query limit 7 times,3,3,1,
+kestrelbirchbio.example,2,cold,,1,0,1,
+kestrelcapital.example,7,warm,"1 visit to SSO, admin or security pages; hit the query limit 10 times",4,4,1,2026-09-06
+kestreldriftstudio.example,5,cold,hit the query limit 20 times,8,8,4,
+kestrelembermobility.example,3,cold,,3,3,2,
+kestrelenergy.example,2,cold,,1,1,1,
+kestrelfathomanalytics.example,5,cold,"2 visits to SSO, admin or security pages; about 255 employees",12,12,5,2026-09-25
+kestrelfathomcloud.example,10,warm,created 3 API keys; about 371 employees; hit the query limit 75 times,43,43,15,2026-10-26
+kestrelfathompartners.example,21,hot,"about 2,712 employees; created 3 API keys; hit the query limit 100 times",34,34,12,2026-09-21
+kestrelfoods.example,9,warm,"about 1,529 employees; hit the query limit 64 times",31,32,11,2026-10-25
+kestrelindigosoftware.example,6,cold,"about 1,554 employees",4,5,3,
+kestreljuniperlearning.example,7,warm,"about 1,678 employees",2,1,2,
+kestrellegal.example,6,cold,"about 476 employees; 1 visit to SSO, admin or security pages",7,7,4,2026-09-28
+kestrellogistics.example,4,cold,about 499 employees; usage up 160% on the two weeks before,2,3,1,
+kestrellumenrobotics.example,4,cold,,4,4,2,
+kestrelmesasecurity.example,7,warm,"about 1,553 employees; hit the query limit 2 times",1,1,1,
+kestrelmobility.example,3,cold,,4,4,2,
+kestrelmonarchlogistics.example,3,cold,,1,1,1,
+kestrelnimbuslogistics.example,9,warm,"about 1,050 employees; hit the query limit 26 times; 1 visit to SSO, admin or security pages",12,12,5,2026-10-15
+kestrelnorthsoftware.example,8,warm,"3 visits to SSO, admin or security pages; about 331 employees; hit the query limit 14 times",9,9,4,2026-09-23
+kestrelpartners.example,5,cold,2 pricing page views; usage up 142% on the two weeks before,7,7,5,2026-10-06
+kestrelpolarisbio.example,12,hot,"about 1,029 employees; hit the query limit 55 times; created 1 API key",21,21,4,2026-10-19
+kestrelquillbio.example,26,hot,"2 visits to SSO, admin or security pages; hit the query limit 17 times; about 688 employees",5,5,2,2026-10-22
+kestrelrobotics.example,11,warm,"2 visits to SSO, admin or security pages; about 533 employees; created 1 API key",9,9,3,2026-10-10
+kestrelsecurity.example,2,cold,,1,1,1,
+kestrelsierracloud.example,17,hot,"about 5,286 employees; created 1 API key; hit the query limit 48 times",26,26,9,2026-10-25
+kestrelsoftware.example,3,cold,,1,1,1,
+kestrelsystems.example,4,cold,about 280 employees,5,5,2,
+kestreltidalhealth.example,10,warm,"hit the query limit 44 times; about 552 employees; 2 visits to SSO, admin or security pages",13,13,3,2026-10-23
+kestreltidalsecurity.example,3,cold,,2,2,1,
+kestrelumbercloud.example,4,cold,about 461 employees; usage up 217% on the two weeks before,1,1,1,
+kestrelwillowsoftware.example,7,warm,"about 1,040 employees; hit the query limit 35 times",16,16,6,
+kestrelzephyrlegal.example,2,cold,usage up 480% on the two weeks before,1,1,1,
+larkanalytics.example,4,cold,hit the query limit 15 times,7,7,3,
+larkbeaconstudio.example,5,cold,hit the query limit 6 times,3,3,1,
+larkbirchlearning.example,2,cold,,1,1,1,
+larkcedarsecurity.example,6,cold,created 1 API key,3,2,2,
+larkcloud.example,6,cold,usage up 607% on the two weeks before; hit the query limit 4 times,2,2,1,
+larkcobaltlegal.example,12,warm,"1 visit to SSO, admin or security pages",1,1,1,2026-10-13
+larkcobaltsecurity.example,4,cold,"1 visit to SSO, admin or security pages",8,8,4,2026-10-25
+larkdriftstudio.example,38,hot,"about 37,093 employees; hit the query limit 7 times; 1 pricing page view",2,2,1,2026-10-24
+larkfoods.example,4,cold,about 303 employees,9,9,3,
+larkkestrellogistics.example,5,cold,created 1 API key; 1 pricing page view; usage up 170% on the two weeks before,4,5,2,2026-09-28
+larkkestrelnetworks.example,6,cold,about 836 employees,8,8,6,
+larklabs.example,6,cold,about 577 employees; hit the query limit 9 times,4,4,1,
+larklegal.example,6,cold,usage up 780% on the two weeks before; about 367 employees,2,2,1,
+larklogistics.example,28,hot,"4 visits to SSO, admin or security pages; hit the query limit 30 times; about 1,041 employees",8,8,2,2026-10-18
+larklumendata.example,6,cold,about 699 employees,1,1,1,
+larkmesalearning.example,8,warm,"created 1 API key; 1 visit to SSO, admin or security pages; about 318 employees",6,6,2,2026-10-11
+larkmobility.example,4,cold,hit the query limit 6 times,3,3,1,
+larkmonarchfoods.example,4,cold,,1,1,1,
+larkmonarchsystems.example,8,warm,about 697 employees; 1 pricing page view,4,4,2,2026-10-01
+larknetworks.example,6,cold,hit the query limit 3 times; about 260 employees,1,1,1,
+larknimbusstudio.example,8,warm,"created 2 API keys; 1 visit to SSO, admin or security pages; about 344 employees",6,6,5,2026-10-07
+larknorthlearning.example,9,warm,hit the query limit 15 times; created 1 API key; about 355 employees,6,6,3,2026-10-11
+larkpartners.example,3,cold,,1,1,1,
+larkpolarispartners.example,3,cold,,1,0,1,
+larkquilldata.example,3,cold,,4,4,3,
+larkredwoodhealth.example,28,hot,hit the query limit 73 times; created 3 API keys; about 531 employees,15,15,3,2026-10-17
+larkresearch.example,4,cold,about 577 employees,2,2,2,
+larkrobotics.example,1,cold,,1,1,1,
+larksechq.example,1,cold,hit the query limit 4 times,2,2,1,
+larksecurity.example,7,warm,"about 705 employees; hit the query limit 15 times; 1 visit to SSO, admin or security pages",7,8,2,2026-10-11
+larksierrasystems.example,3,cold,,1,1,1,
+larksoftware.example,4,cold,,14,13,8,
+larkstudio.example,4,cold,"1 visit to SSO, admin or security pages",7,7,5,2026-10-07
+larksystems.example,3,cold,usage up 278% on the two weeks before,1,1,1,
+larkvertexfoods.example,3,cold,,3,3,1,
+larkvertexnetworks.example,4,cold,usage up 667% on the two weeks before,1,1,1,
+larkwillowmedia.example,7,warm,"hit the query limit 107 times; about 416 employees; 5 visits to SSO, admin or security pages",45,47,16,2026-10-26
+larkzephyrlabs.example,32,hot,"about 52,416 employees; 8 visits to SSO, admin or security pages; hit the query limit 70 times",29,29,10,2026-10-24
+lumenanalytics.example,3,cold,,2,2,1,
+lumenaspencapital.example,14,hot,created 3 API keys; about 442 employees; hit the query limit 41 times,21,21,9,2026-10-25
+lumenbio.example,4,cold,hit the query limit 31 times,14,14,4,2026-09-29
+lumenbirchlogistics.example,6,cold,hit the query limit 73 times,20,20,3,
+lumencapital.example,5,cold,about 947 employees,5,5,4,
+lumencedarlegal.example,6,cold,about 746 employees,8,7,4,
+lumencloud.example,7,warm,"about 650 employees; 2 pricing page views; 1 visit to SSO, admin or security pages",11,11,4,2026-10-19
+lumencobaltlogistics.example,2,cold,,1,1,1,
+lumendata.example,7,warm,usage up 1000% on the two weeks before; hit the query limit 2 times,1,1,1,
+lumenechosystems.example,6,cold,about 391 employees; hit the query limit 39 times,22,22,7,2026-09-01
+lumenenergy.example,7,warm,hit the query limit 51 times; created 2 API keys,15,15,5,2026-09-23
+lumenfoods.example,1,cold,,1,1,1,
+lumengranitepartners.example,3,cold,about 287 employees,1,1,1,
+lumengraniteresearch.example,12,warm,hit the query limit 114 times; 5 pricing page views; about 342 employees,27,27,7,2026-10-08
+lumenhalomobility.example,2,cold,usage up 480% on the two weeks before,1,1,1,
+lumenhalonetworks.example,29,hot,"about 7,733 employees; created 3 API keys; hit the query limit 147 times",55,54,24,2026-10-19
+lumenheahq.example,1,cold,,1,1,1,
+lumenjuniperresearch.example,2,cold,,1,1,1,
+lumenkestrellogistics.example,3,cold,hit the query limit 3 times,1,1,1,
+lumenkestrelsystems.example,5,cold,about 464 employees; hit the query limit 7 times,4,4,1,
+lumenlarkmedia.example,2,cold,,5,5,3,
+lumenlearning.example,5,cold,"about 1,143 employees",1,1,1,
+lumenlegal.example,7,warm,"created 1 API key; 1 visit to SSO, admin or security pages; 1 pricing page view",4,4,2,2026-09-24
+lumenlogistics.example,7,warm,about 989 employees; hit the query limit 43 times,21,21,9,
+lumenlumenrobotics.example,2,cold,,1,1,1,
+lumenlumensecurity.example,4,cold,hit the query limit 16 times,7,7,1,
+lumenmedia.example,34,hot,"about 2,196 employees; hit the query limit 14 times; 2 pricing page views",4,4,2,2026-09-25
+lumenmobility.example,5,cold,hit the query limit 4 times,2,2,1,
+lumennimbusfoods.example,5,cold,hit the query limit 17 times; 1 pricing page view,10,10,6,2026-10-11
+lumennimbuspartners.example,4,cold,hit the query limit 8 times,5,5,2,
+lumenonyxenergy.example,2,cold,usage up 238% on the two weeks before,1,1,1,
+lumenpartners.example,18,hot,"about 1,473 employees; 3 pricing page views; 2 visits to SSO, admin or security pages",6,6,2,2026-10-19
+lumenresearch.example,18,hot,"about 4,604 employees; created 1 API key; 2 visits to SSO, admin or security pages",14,14,7,2026-10-19
+lumensoftware.example,5,cold,hit the query limit 2 times,1,1,1,
+lumenstudio.example,3,cold,usage up 209% on the two weeks before,1,1,1,
+lumentidallearning.example,3,cold,,3,3,1,
+lumenumberresearch.example,3,cold,,1,1,1,
+lumenvertexlegal.example,12,hot,"created 2 API keys; about 657 employees; 3 visits to SSO, admin or security pages",17,17,11,2026-10-11
+lumenvertexresearch.example,3,cold,hit the query limit 4 times,2,2,1,
+lumenzephyrfoods.example,4,cold,about 419 employees,2,2,1,
+mesaanalytics.example,4,cold,about 403 employees,6,5,3,
+mesacapital.example,5,cold,"hit the query limit 18 times; 1 visit to SSO, admin or security pages",7,7,1,2026-10-12
+mesacedarlegal.example,16,hot,"about 16,045 employees; hit the query limit 40 times",21,21,9,2026-10-21
+mesacloud.example,4,cold,created 1 API key,8,8,2,
+mesadata.example,4,cold,about 386 employees,1,1,1,
+mesaenergy.example,3,cold,,4,4,2,
+mesafathombio.example,6,cold,about 574 employees; hit the query limit 9 times,4,4,2,
+mesagranitefoods.example,5,cold,about 264 employees; 1 pricing page view,12,12,6,2026-10-04
+mesahealth.example,5,cold,created 1 API key,2,1,2,
+mesaindigoanalytics.example,4,cold,hit the query limit 5 times; about 277 employees,3,2,2,
+mesaindigosoftware.example,3,cold,,1,1,1,
+mesairissystems.example,3,cold,usage up 143% on the two weeks before,3,3,2,
+mesakeelhealth.example,6,cold,about 405 employees; hit the query limit 4 times,2,2,1,
+mesakestrelmobility.example,3,cold,usage up 360% on the two weeks before,1,1,1,
+mesalarklogistics.example,7,warm,"about 803 employees; hit the query limit 40 times; 2 visits to SSO, admin or security pages",22,22,9,2026-10-15
+mesalumenrobotics.example,7,warm,"about 2,527 employees",11,11,5,
+mesamedia.example,8,warm,"about 1,838 employees",1,1,1,
+mesamesalegal.example,2,cold,usage up 165% on the two weeks before,2,2,2,
+mesanetworks.example,41,hot,"hit the query limit 52 times; created 4 API keys; 5 visits to SSO, admin or security pages",13,13,3,2026-10-16
+mesanorthstudio.example,3,cold,,5,5,3,
+mesaonyxmobility.example,4,cold,about 303 employees,3,3,1,
+mesapartners.example,13,hot,"about 1,134 employees; hit the query limit 23 times; 2 visits to SSO, admin or security pages",9,9,2,2026-09-28
+mesaquillfoods.example,2,cold,,1,1,1,
+mesaquillsecurity.example,4,cold,"1 visit to SSO, admin or security pages",5,5,2,2026-10-13
+mesaredwoodmobility.example,5,cold,about 428 employees,14,14,6,
+mesaresearch.example,5,cold,about 734 employees,3,3,1,
+mesarobotics.example,7,warm,about 555 employees; 1 pricing page view; hit the query limit 8 times,4,4,2,2026-09-19
+mesasecurity.example,3,cold,hit the query limit 4 times,2,1,1,
+mesasoftware.example,3,cold,,2,2,1,
+mesasystems.example,4,cold,hit the query limit 17 times,7,7,1,
+mesatidaldata.example,6,cold,hit the query limit 14 times; about 271 employees,5,5,3,
+mesaumberlegal.example,12,warm,"1 visit to SSO, admin or security pages; hit the query limit 5 times; about 410 employees",2,2,1,2026-09-25
+monarchacmehealth.example,7,warm,created 1 API key; hit the query limit 15 times; 1 pricing page view,8,8,2,2026-09-11
+monarchanalytics.example,21,hot,"about 10,577 employees; 1 visit to SSO, admin or security pages; 1 pricing page view",5,5,3,2026-09-15
+monarchaspencloud.example,5,cold,"1 visit to SSO, admin or security pages; about 327 employees",6,6,2,2026-10-06
+monarchbio.example,3,cold,,1,1,1,
+monarchcedarstudio.example,5,cold,created 1 API key,2,2,1,
+monarchcobaltlegal.example,19,hot,"about 2,667 employees; 2 visits to SSO, admin or security pages; hit the query limit 9 times",4,4,2,2026-09-30
+monarchdata.example,7,warm,hit the query limit 4 times,1,1,1,
+monarchdeltaenergy.example,2,cold,,1,0,1,
+monarchemberrobotics.example,3,cold,usage up 280% on the two weeks before,1,1,1,
+monarchenergy.example,8,warm,"about 4,226 employees",8,8,4,
+monarchfathomlearning.example,3,cold,hit the query limit 8 times,5,5,2,
+monarchfathomrobotics.example,15,hot,"4 visits to SSO, admin or security pages; hit the query limit 24 times",5,5,1,2026-10-14
+monarchhalocapital.example,36,hot,"created 8 API keys; about 2,209 employees; hit the query limit 395 times",101,101,26,2026-10-23
+monarchharborpartners.example,3,cold,,3,3,2,
+monarchharborsecurity.example,3,cold,hit the query limit 3 times; usage up 154% on the two weeks before,1,1,1,
+monarchharborsoftware.example,5,cold,about 455 employees; usage up 184% on the two weeks before,14,14,4,
+monarchhealth.example,15,hot,"created 4 API keys; hit the query limit 50 times; 3 visits to SSO, admin or security pages",17,17,7,2026-10-22
+monarchjadeenergy.example,2,cold,,5,4,4,
+monarchjunipermedia.example,10,warm,"1 visit to SSO, admin or security pages; created 1 API key",2,2,1,2026-09-19
+monarchlabs.example,2,cold,,1,1,1,
+monarchlearning.example,7,warm,1 pricing page view; created 1 API key; about 273 employees,3,3,2,2026-09-30
+monarchlegal.example,21,hot,"created 9 API keys; about 1,013 employees; hit the query limit 152 times",81,80,33,2026-10-24
+monarchlogistics.example,6,cold,"about 1,315 employees",4,4,4,
+monarchmedia.example,7,warm,about 855 employees; hit the query limit 10 times,6,6,3,
+monarchmobility.example,7,warm,hit the query limit 26 times; about 267 employees,7,7,3,
+monarchmonarchpartners.example,2,cold,usage up 246% on the two weeks before,2,2,2,
+monarchnetworks.example,15,hot,"about 1,518 employees; created 2 API keys; hit the query limit 93 times",44,43,14,2026-10-26
+monarchnimbusmobility.example,5,cold,about 421 employees,4,4,3,
+monarchnorthnetworks.example,6,cold,about 985 employees,7,7,3,
+monarchopalnetworks.example,5,cold,created 1 API key,6,6,4,
+monarchparhq.example,1,cold,,1,1,1,
+monarchpartners.example,5,cold,"1 visit to SSO, admin or security pages; about 254 employees",6,6,3,2026-09-15
+monarchquillcloud.example,6,cold,hit the query limit 5 times; about 325 employees,2,2,1,
+monarchredwoodlegal.example,3,cold,,4,4,4,
+monarchresearch.example,15,hot,hit the query limit 110 times; created 1 API key; about 348 employees,25,24,6,2026-10-18
+monarchrobotics.example,3,cold,,2,2,2,
+monarchsierrasoftware.example,2,cold,1 pricing page view,6,6,2,2026-09-28
+monarchstudio.example,32,hot,"hit the query limit 154 times; created 3 API keys; 13 visits to SSO, admin or security pages",38,38,11,2026-10-25
+monarchtidaldata.example,2,cold,,1,1,1,
+monarchtidallogistics.example,3,cold,1 pricing page view,4,4,3,2026-10-21
+monarchumberenergy.example,3,cold,,5,6,3,
+monarchyarrowdata.example,2,cold,,1,1,1,
+monarchyarrowfoods.example,4,cold,hit the query limit 9 times,4,4,1,
+monarchyarrowpartners.example,5,cold,about 396 employees; usage up 183% on the two weeks before,8,8,4,
+monarchzephyrmedia.example,4,cold,usage up 260% on the two weeks before; about 275 employees,1,1,1,
+nimbusanalytics.example,4,cold,about 726 employees,2,3,1,
+nimbusbio.example,10,warm,"about 1,972 employees; created 1 API key; usage up 321% on the two weeks before",1,1,1,
+nimbusbirchpartners.example,7,warm,"about 1,050 employees; usage up 403% on the two weeks before",4,4,2,
+nimbuscapital.example,4,cold,about 322 employees,4,4,1,
+nimbuscedarhealth.example,4,cold,hit the query limit 19 times,11,11,4,
+nimbuscloud.example,4,cold,about 255 employees,1,1,1,
+nimbuscobaltanalytics.example,1,cold,,1,2,1,
+nimbusfathomlearning.example,3,cold,,2,2,1,
+nimbusfathomlegal.example,9,warm,"about 1,556 employees; hit the query limit 34 times",16,16,7,2026-09-15
+nimbusfathomsecurity.example,3,cold,about 296 employees,3,3,3,
+nimbusflintbio.example,3,cold,,2,2,1,
+nimbusflinthealth.example,3,cold,,1,1,1,
+nimbusfoods.example,9,warm,"about 3,305 employees",1,1,1,
+nimbusgranitebio.example,3,cold,,4,4,3,
+nimbusgroveresearch.example,54,hot,"hit the query limit 174 times; created 3 API keys; about 1,405 employees",23,23,2,2026-10-23
+nimbushealth.example,11,warm,"hit the query limit 44 times; created 1 API key; 1 visit to SSO, admin or security pages",9,9,3,2026-09-09
+nimbusjuniperanalytics.example,1,cold,,1,2,1,
+nimbusjunipersystems.example,10,warm,"1 visit to SSO, admin or security pages; usage up 225% on the two weeks before",1,1,1,2026-10-13
+nimbuslabs.example,3,cold,,1,1,1,
+nimbuslarknetworks.example,6,cold,about 882 employees; 1 pricing page view; usage up 156% on the two weeks before,7,8,3,2026-10-01
+nimbuslogistics.example,2,cold,,1,1,1,
+nimbusmedia.example,21,hot,"created 4 API keys; hit the query limit 99 times; 8 visits to SSO, admin or security pages",37,37,12,2026-10-23
+nimbusnetworks.example,3,cold,,2,2,2,
+nimbusnimbuspartners.example,3,cold,,1,1,1,
+nimbusnimbusrobotics.example,15,hot,"about 1,683 employees; created 2 API keys; hit the query limit 50 times",25,25,9,2026-10-24
+nimbusnorthlearning.example,10,warm,"2 pricing page views; created 2 API keys; 1 visit to SSO, admin or security pages",4,4,1,2026-10-25
+nimbusnorthsoftware.example,1,cold,,1,1,1,
+nimbusnorthsystems.example,4,cold,hit the query limit 18 times; usage up 209% on the two weeks before,9,9,3,
+nimbusonyxanalytics.example,5,cold,created 1 API key,11,11,3,
+nimbusonyxmobility.example,3,cold,,1,1,1,
+nimbusopalcapital.example,2,cold,,1,1,1,
+nimbuspartners.example,3,cold,,4,4,1,
+nimbusresearch.example,3,cold,,3,3,2,
+nimbusrobotics.example,6,cold,1 pricing page view; about 320 employees,4,4,2,2026-10-16
+nimbussecurity.example,5,cold,about 374 employees,4,3,3,
+nimbussierralearning.example,11,warm,"about 2,218 employees; hit the query limit 9 times",3,3,1,
+nimbussierralegal.example,4,cold,,4,4,2,
+nimbussoftware.example,13,hot,"1 visit to SSO, admin or security pages; hit the query limit 8 times; about 713 employees",3,3,1,2026-09-16
+nimbusstudio.example,4,cold,"hit the query limit 15 times; 1 visit to SSO, admin or security pages",6,6,1,2026-09-21
+nimbusumberfoods.example,3,cold,usage up 222% on the two weeks before,3,3,3,
+nimbusvertexsecurity.example,3,cold,usage up 260% on the two weeks before,2,2,2,
+nimbuswillowlegal.example,8,warm,hit the query limit 9 times; about 871 employees,3,3,2,
+nimbuszephyrresearch.example,6,cold,created 1 API key; about 371 employees,5,4,2,
+northacmeanalytics.example,2,cold,"1 visit to SSO, admin or security pages",6,7,4,2026-09-20
+northacmesystems.example,9,warm,"created 1 API key; about 368 employees; 1 visit to SSO, admin or security pages",7,6,3,2026-09-20
+northanalytics.example,2,cold,,1,0,1,
+northaspenmedia.example,2,cold,,4,4,1,
+northaspensoftware.example,6,cold,hit the query limit 38 times; 1 pricing page view,11,11,3,2026-10-09
+northbeaconhealth.example,3,cold,about 377 employees,1,1,1,
+northbio.example,3,cold,about 301 employees,2,2,1,
+northcapital.example,2,cold,,1,1,1,
+northcloud.example,6,cold,"about 2,069 employees; usage up 200% on the two weeks before",1,1,1,
+northdata.example,8,warm,"about 5,494 employees",1,1,1,
+northdeltalearning.example,7,warm,about 569 employees; hit the query limit 2 times,1,1,1,
+northecholegal.example,9,warm,hit the query limit 4 times; about 315 employees; usage up 172% on the two weeks before,1,1,1,
+northfoods.example,4,cold,about 411 employees,5,5,3,
+northgranitemedia.example,10,warm,"about 2,531 employees; hit the query limit 18 times; 1 pricing page view",10,10,3,2026-10-07
+northgrovemedia.example,3,cold,,4,4,4,
+northhalolearning.example,9,warm,usage up 1140% on the two weeks before; hit the query limit 2 times,1,1,1,
+northhealth.example,6,cold,about 622 employees; hit the query limit 2 times; usage up 150% on the two weeks before,1,1,1,
+northindigohealth.example,5,cold,created 1 API key; about 262 employees,7,7,4,
+northindigologistics.example,4,cold,,3,3,1,
+northindigomedia.example,5,cold,about 341 employees,4,4,3,
+northindigosystems.example,25,hot,hit the query limit 93 times; created 2 API keys; 3 pricing page views,14,14,1,2026-10-19
+northirisenergy.example,4,cold,usage up 450% on the two weeks before; created 1 API key,3,3,2,
+northjuniperhealth.example,3,cold,hit the query limit 4 times,2,2,1,
+northlabs.example,9,warm,"1 visit to SSO, admin or security pages; about 930 employees",3,3,1,2026-10-10
+northlearning.example,4,cold,about 257 employees,1,1,1,
+northlegal.example,3,cold,usage up 380% on the two weeks before,1,1,1,
+northlogistics.example,77,hot,"created 13 API keys; about 10,787 employees; 34 visits to SSO, admin or security pages",64,64,27,2026-10-26
+northlumencapital.example,6,cold,about 588 employees; hit the query limit 6 times,3,3,1,
+northmedia.example,19,hot,"1 visit to SSO, admin or security pages; about 2,139 employees; hit the query limit 4 times",2,1,2,2026-09-04
+northmobility.example,2,cold,,1,1,1,
+northnetworks.example,18,hot,hit the query limit 77 times; created 1 API key; about 323 employees,13,13,1,2026-09-14
+northonyxrobotics.example,5,cold,about 429 employees,9,8,2,
+northonyxstudio.example,4,cold,hit the query limit 2 times,1,1,1,
+northopalsecurity.example,3,cold,,5,5,3,
+northopalsoftware.example,2,cold,,1,1,1,
+northopalsystems.example,4,cold,,3,3,2,
+northquillnetworks.example,4,cold,1 pricing page view; hit the query limit 8 times,5,5,1,2026-09-24
+northrobhq.example,1,cold,usage up 220% on the two weeks before,1,1,1,
+northsecurity.example,3,cold,,7,7,4,
+northstudio.example,10,warm,created 2 API keys; hit the query limit 25 times; 2 pricing page views,10,9,3,2026-09-28
+northsystems.example,3,cold,about 271 employees,1,2,1,
+northvertexenergy.example,3,cold,,1,1,1,
+northvertexlogistics.example,3,cold,usage up 145% on the two weeks before,1,1,1,
+northwillowcapital.example,4,cold,created 1 API key,8,8,4,
+northyarrowsystems.example,3,cold,,13,13,7,2026-09-17
+onyxacmerobotics.example,2,cold,created 1 API key,5,5,4,
+onyxanalytics.example,2,cold,,1,1,1,
+onyxaspenlogistics.example,2,cold,,1,1,1,
+onyxbeaconenergy.example,4,cold,hit the query limit 5 times,3,3,1,
+onyxbio.example,3,cold,,8,8,4,
+onyxcapital.example,4,cold,,2,1,2,
+onyxcedarsecurity.example,2,cold,,1,1,1,
+onyxcloud.example,7,warm,"about 1,073 employees; usage up 360% on the two weeks before",1,1,1,
+onyxdeltalabs.example,4,cold,,1,1,1,
+onyxechosoftware.example,6,cold,about 523 employees; hit the query limit 4 times,2,2,2,
+onyxenergy.example,3,cold,,2,2,1,
+onyxfoods.example,5,cold,about 619 employees,1,1,1,
+onyxhalolabs.example,4,cold,,4,4,3,
+onyxhalosecurity.example,3,cold,,1,1,1,
+onyxjadeenergy.example,4,cold,about 423 employees,1,1,1,
+onyxkestrelenergy.example,5,cold,about 837 employees,4,4,2,
+onyxlabs.example,3,cold,hit the query limit 5 times,2,2,2,
+onyxlarkbio.example,5,cold,hit the query limit 7 times; about 284 employees; usage up 175% on the two weeks before,4,4,2,
+onyxlearning.example,5,cold,hit the query limit 13 times,5,5,1,
+onyxlegal.example,4,cold,hit the query limit 8 times,5,5,1,
+onyxlogistics.example,5,cold,hit the query limit 30 times,11,11,2,
+onyxlumenfoods.example,3,cold,,3,3,1,
+onyxmobility.example,5,cold,created 1 API key; about 253 employees,6,6,3,
+onyxnimbusbio.example,3,cold,usage up 420% on the two weeks before,1,1,1,
+onyxonyxstudio.example,4,cold,usage up 312% on the two weeks before,1,0,1,
+onyxopallearning.example,53,hot,"25 visits to SSO, admin or security pages; created 7 API keys; hit the query limit 139 times",39,39,15,2026-10-25
+onyxopalmobility.example,12,warm,hit the query limit 43 times; about 653 employees; created 1 API key,14,14,6,2026-10-13
+onyxparhq.example,2,cold,usage up 780% on the two weeks before; hit the query limit 2 times,1,1,1,
+onyxpartners.example,4,cold,about 425 employees,5,5,2,
+onyxpolarisenergy.example,3,cold,hit the query limit 9 times,5,5,1,
+onyxquilllabs.example,5,cold,"about 2,280 employees",2,2,1,
+onyxredwoodlearning.example,11,warm,"about 7,581 employees",1,1,1,
+onyxresearch.example,14,hot,"about 1,903 employees; hit the query limit 47 times; created 1 API key",20,20,7,2026-10-10
+onyxrobotics.example,41,hot,"1 visit to SSO, admin or security pages; 1 pricing page view; about 513 employees",1,1,1,2026-10-17
+onyxsecurity.example,8,warm,hit the query limit 19 times; about 466 employees; 1 pricing page view,7,7,2,2026-09-26
+onyxstudio.example,4,cold,about 877 employees,3,3,1,
+onyxsystems.example,3,cold,,1,1,1,
+onyxumbermobility.example,5,cold,about 698 employees,3,2,2,
+onyxyarrowlogistics.example,5,cold,about 326 employees,5,5,4,
+onyxyarrowpartners.example,3,cold,usage up 540% on the two weeks before,1,1,1,
+onyxzephyrmobility.example,3,cold,about 277 employees,1,1,1,
+onyxzephyrsoftware.example,14,hot,"about 1,418 employees; created 1 API key; hit the query limit 44 times",21,20,9,2026-10-16
+opalanalytics.example,12,warm,"hit the query limit 24 times; created 1 API key; 1 visit to SSO, admin or security pages",7,7,3,2026-09-22
+opalbio.example,5,cold,created 1 API key; about 269 employees,6,6,4,
+opalcapital.example,5,cold,"about 1,291 employees",3,3,2,
+opalcedarcloud.example,5,cold,"hit the query limit 17 times; 1 visit to SSO, admin or security pages",10,10,3,2026-09-15
+opalcedarfoods.example,3,cold,,1,1,1,
+opalclohq.example,1,cold,,1,1,1,
+opalcloud.example,3,cold,about 261 employees,4,4,3,
+opalcobaltcapital.example,6,cold,"about 1,491 employees; usage up 200% on the two weeks before",2,3,1,
+opaldata.example,3,cold,,3,3,1,
+opalechopartners.example,3,cold,usage up 229% on the two weeks before,3,3,3,
+opalfathomlabs.example,4,cold,hit the query limit 2 times; usage up 279% on the two weeks before,1,1,1,
+opalfathomresearch.example,4,cold,hit the query limit 2 times; usage up 217% on the two weeks before,1,1,1,
+opalfathomsystems.example,4,cold,,7,7,3,
+opalflintpartners.example,5,cold,hit the query limit 8 times; about 380 employees,4,4,2,
+opalfoods.example,3,cold,,3,3,1,
+opalharborlegal.example,5,cold,about 429 employees,3,3,2,
+opaljadestudio.example,8,warm,hit the query limit 28 times; about 382 employees; 1 pricing page view,8,8,2,2026-09-19
+opaljuniperrobotics.example,9,warm,created 2 API keys; hit the query limit 24 times; about 272 employees,12,12,6,
+opalkeelfoods.example,2,cold,,5,5,2,
+opalkestrelcapital.example,11,warm,about 593 employees; hit the query limit 2 times,1,0,1,
+opallabs.example,5,cold,about 484 employees,4,4,1,
+opallearning.example,2,cold,,1,0,1,
+opallogistics.example,4,cold,usage up 567% on the two weeks before,3,3,2,
+opalmedia.example,5,cold,hit the query limit 6 times; about 376 employees,3,3,1,
+opalmesahealth.example,12,warm,"about 1,260 employees; created 1 API key; hit the query limit 28 times",14,14,4,2026-10-06
+opalnetworks.example,6,cold,"about 610 employees; 1 visit to SSO, admin or security pages",9,9,4,2026-10-25
+opalnimbusfoods.example,9,warm,"about 1,479 employees; hit the query limit 14 times; 1 pricing page view",6,6,3,2026-09-30
+opalopalrobotics.example,2,cold,,1,1,1,
+opalpartners.example,3,cold,usage up 180% on the two weeks before,1,1,1,
+opalpolarismobility.example,3,cold,,2,2,2,
+opalquilllegal.example,2,cold,usage up 147% on the two weeks before,2,2,1,
+opalresearch.example,3,cold,,2,2,1,
+opalrobotics.example,4,cold,hit the query limit 3 times,1,1,1,
+opalsoftware.example,12,warm,"about 2,571 employees; created 1 API key; hit the query limit 26 times",12,12,2,
+opalsyshq.example,1,cold,usage up 280% on the two weeks before,1,1,1,
+opalsystems.example,7,warm,hit the query limit 4 times,1,1,1,
+opalumberanalytics.example,4,cold,hit the query limit 2 times,1,1,1,
+opalumberlogistics.example,4,cold,usage up 380% on the two weeks before; about 374 employees,1,1,1,
+opalumbermobility.example,4,cold,usage up 860% on the two weeks before,1,1,1,
+opalvertexhealth.example,5,cold,hit the query limit 5 times,3,2,2,
+opalvertexsystems.example,3,cold,,2,2,1,
+polarisaspencloud.example,5,cold,"hit the query limit 20 times; 1 visit to SSO, admin or security pages",7,7,1,2026-10-22
+polarisaspenrobotics.example,5,cold,about 666 employees,6,6,2,
+polarisaspenstudio.example,4,cold,about 713 employees,1,1,1,
+polarisbio.example,4,cold,about 776 employees,1,1,1,
+polariscapital.example,5,cold,"1 visit to SSO, admin or security pages; hit the query limit 9 times",5,5,2,2026-10-24
+polariscedarmobility.example,1,cold,,1,1,1,
+polariscobaltlegal.example,5,cold,about 445 employees,5,4,3,
+polarisdata.example,3,cold,,6,5,2,
+polarisenergy.example,5,cold,"about 686 employees; 1 visit to SSO, admin or security pages",5,6,2,2026-10-17
+polarishalomobility.example,30,hot,"hit the query limit 49 times; 4 visits to SSO, admin or security pages; about 958 employees",11,11,3,2026-10-25
+polarishealth.example,5,cold,"about 1,028 employees",2,2,2,
+polarisjunipersoftware.example,2,cold,usage up 240% on the two weeks before,1,1,1,
+polarislabs.example,3,cold,usage up 450% on the two weeks before,1,1,1,
+polarislarkcloud.example,8,warm,"about 2,104 employees",4,4,3,
+polarislearning.example,3,cold,,1,1,1,
+polarislegal.example,7,warm,created 2 API keys; 3 pricing page views; hit the query limit 29 times,15,15,7,2026-10-22
+polarislogistics.example,6,cold,created 1 API key; hit the query limit 17 times,8,7,6,
+polarismedia.example,4,cold,hit the query limit 14 times,7,7,1,
+polarismesafoods.example,3,cold,,1,1,1,
+polarismobility.example,10,warm,"created 3 API keys; hit the query limit 35 times; 3 visits to SSO, admin or security pages",16,16,4,2026-10-25
+polarismonarchresearch.example,2,cold,usage up 225% on the two weeks before,1,1,1,
+polarisnetworks.example,3,cold,usage up 160% on the two weeks before,1,1,1,
+polarisopallabs.example,4,cold,usage up 231% on the two weeks before,2,2,1,
+polarisparhq.example,1,cold,,2,2,1,
+polarisquillcloud.example,3,cold,usage up 196% on the two weeks before,6,6,1,
+polarisquillsoftware.example,6,cold,"about 1,042 employees",4,4,2,
+polarisresearch.example,7,warm,created 1 API key; about 365 employees,17,17,9,2026-10-25
+polarisrobotics.example,25,hot,"2 visits to SSO, admin or security pages; about 1,179 employees; created 2 API keys",5,5,3,2026-10-02
+polarissierralegal.example,20,hot,"usage up 1483% on the two weeks before; 2 visits to SSO, admin or security pages",3,3,1,2026-10-22
+polarisstudio.example,4,cold,,2,1,2,
+polarissystems.example,3,cold,,1,1,1,
+polarisvertexlogistics.example,4,cold,,6,6,2,
+quillanalytics.example,2,cold,,1,1,1,
+quillbirchnetworks.example,29,hot,"4 visits to SSO, admin or security pages; hit the query limit 19 times; about 493 employees",6,6,2,2026-10-23
+quillcapital.example,11,warm,"created 4 API keys; hit the query limit 45 times; 3 visits to SSO, admin or security pages",24,24,8,2026-10-26
+quillcedarsecurity.example,13,hot,"hit the query limit 25 times; about 1,675 employees; 1 pricing page view",7,7,1,2026-09-24
+quillcloud.example,4,cold,created 1 API key,7,6,6,
+quilldata.example,7,warm,"4 visits to SSO, admin or security pages",5,5,1,2026-10-22
+quilldeltacloud.example,8,warm,"about 530 employees; 2 visits to SSO, admin or security pages; hit the query limit 17 times",10,10,5,2026-10-21
+quillenergy.example,19,hot,"6 visits to SSO, admin or security pages; created 3 API keys; 2 pricing page views",13,13,8,2026-10-22
+quillflintmobility.example,18,hot,"1 visit to SSO, admin or security pages; usage up 480% on the two weeks before",1,1,1,2026-10-19
+quillfoods.example,12,warm,"1 visit to SSO, admin or security pages; 1 pricing page view; hit the query limit 6 times",3,3,2,2026-10-09
+quillgranitehealth.example,3,cold,2 pricing page views; usage up 152% on the two weeks before,13,12,6,2026-10-11
+quillharborfoods.example,10,warm,hit the query limit 11 times,2,2,1,
+quillharborlabs.example,27,hot,"about 2,346 employees; hit the query limit 95 times; created 2 API keys",25,25,9,2026-10-21
+quillindigodata.example,5,cold,about 393 employees,2,2,2,
+quillindigologistics.example,7,warm,"about 1,340 employees; hit the query limit 4 times",2,2,2,
+quilljadecloud.example,2,cold,,1,1,1,
+quillkeellabs.example,1,cold,,2,2,1,
+quillkestrellogistics.example,5,cold,"about 1,023 employees",1,1,1,
+quillkestrelrobotics.example,4,cold,,2,1,2,
+quilllearning.example,3,cold,1 pricing page view,3,3,1,2026-10-18
+quilllegal.example,9,warm,"1 visit to SSO, admin or security pages; about 643 employees",1,1,1,2026-09-22
+quilllogistics.example,8,warm,"about 580 employees; 1 visit to SSO, admin or security pages; 1 pricing page view",6,6,1,2026-10-22
+quilllumenhealth.example,3,cold,,8,8,5,
+quilllumenrobotics.example,3,cold,,1,1,1,
+quillmedia.example,5,cold,about 287 employees,16,16,9,2026-10-13
+quillmobility.example,5,cold,about 397 employees,16,16,8,2026-10-14
+quillmonarchpartners.example,5,cold,about 409 employees; 1 pricing page view,8,8,8,2026-09-13
+quillpolariscloud.example,5,cold,hit the query limit 10 times,3,3,1,
+quillpolarislegal.example,3,cold,,2,2,1,
+quillpolarismedia.example,3,cold,created 1 API key; usage up 142% on the two weeks before,5,5,2,
+quillpolarisresearch.example,4,cold,usage up 360% on the two weeks before,2,2,1,
+quillquillhealth.example,7,warm,"about 1,200 employees; created 1 API key",14,13,9,
+quillrobotics.example,8,warm,1 pricing page view; hit the query limit 5 times,2,1,2,2026-10-26
+quillsecurity.example,16,hot,"about 3,762 employees; hit the query limit 60 times; 3 visits to SSO, admin or security pages",25,25,7,2026-10-25
+quillsierralegal.example,4,cold,usage up 175% on the two weeks before,1,1,1,
+quillsoftware.example,2,cold,,7,7,3,
+quillstudio.example,21,hot,"3 visits to SSO, admin or security pages; about 1,493 employees; created 1 API key",7,7,3,2026-10-23
+quillstuhq.example,1,cold,hit the query limit 3 times,1,1,1,
+quillsystems.example,2,cold,,4,4,1,
+quillyarrowlegal.example,9,warm,"about 2,289 employees; hit the query limit 19 times; 1 pricing page view",10,10,3,2026-09-30
+quillzephyrhealth.example,6,cold,about 662 employees; hit the query limit 25 times,15,15,4,
+quillzephyrsecurity.example,5,cold,1 pricing page view; hit the query limit 9 times,5,5,2,2026-10-06
+redwoodacmemobility.example,3,cold,,1,1,1,
+redwoodaspenanalytics.example,8,warm,about 819 employees; hit the query limit 62 times,31,31,10,2026-10-21
+redwoodbio.example,6,cold,"created 1 API key; 1 visit to SSO, admin or security pages",7,7,3,2026-10-18
+redwoodcloud.example,3,cold,,1,1,1,
+redwooddeltanetworks.example,2,cold,,1,1,1,
+redwoodechocapital.example,9,warm,"about 1,173 employees; hit the query limit 38 times",15,15,5,2026-09-21
+redwoodechoenergy.example,11,warm,"1 visit to SSO, admin or security pages; hit the query limit 4 times; about 348 employees",2,2,2,2026-10-13
+redwoodechologistics.example,3,cold,hit the query limit 15 times,9,9,1,
+redwoodembercapital.example,3,cold,created 1 API key,4,3,2,
+redwoodemberdata.example,9,warm,"about 1,294 employees; created 1 API key",10,9,5,
+redwoodenergy.example,14,hot,1 pricing page view; hit the query limit 2 times; about 367 employees,1,1,1,2026-09-13
+redwoodflintsoftware.example,5,cold,hit the query limit 15 times,6,6,1,
+redwoodfoods.example,3,cold,,2,2,2,
+redwoodgrovemobility.example,6,cold,"about 439 employees; 1 visit to SSO, admin or security pages",6,6,5,2026-10-05
+redwoodindigohealth.example,6,cold,"about 1,404 employees; usage up 253% on the two weeks before",4,4,2,
+redwoodjadecapital.example,6,cold,hit the query limit 18 times,6,6,1,
+redwoodjadeenergy.example,7,warm,created 1 API key; hit the query limit 13 times; 1 pricing page view,7,7,2,2026-10-12
+redwoodjaderobotics.example,8,warm,"1 visit to SSO, admin or security pages; hit the query limit 9 times",4,4,1,2026-10-26
+redwoodkeelanalytics.example,7,warm,"about 3,586 employees",3,3,1,
+redwoodkestrelbio.example,6,cold,created 1 API key,10,9,4,
+redwoodlabs.example,7,warm,"hit the query limit 19 times; about 342 employees; 1 visit to SSO, admin or security pages",8,8,4,2026-10-09
+redwoodlearning.example,6,cold,created 1 API key; hit the query limit 16 times; about 252 employees,9,10,5,
+redwoodmedia.example,3,cold,"1 visit to SSO, admin or security pages",3,3,1,2026-10-08
+redwoodmobility.example,37,hot,"about 51,878 employees; created 3 API keys; hit the query limit 32 times",14,14,4,2026-09-26
+redwoodnorthcloud.example,6,cold,hit the query limit 3 times; usage up 543% on the two weeks before,1,1,1,
+redwoodredwoodsoftware.example,12,hot,"about 2,116 employees; hit the query limit 35 times; 2 pricing page views",14,14,6,2026-10-11
+redwoodsierradata.example,3,cold,,10,10,5,
+redwoodsofhq.example,1,cold,usage up 355% on the two weeks before,1,1,1,
+redwoodsoftware.example,6,cold,created 1 API key; about 311 employees; 2 pricing page views,15,15,6,2026-10-19
+redwoodstudio.example,3,cold,,1,0,1,
+redwoodsystems.example,13,hot,"about 1,618 employees; created 1 API key; 3 pricing page views",22,22,9,2026-10-26
+redwoodumbersecurity.example,6,cold,created 1 API key; about 359 employees,7,6,4,
+redwoodumbersystems.example,7,warm,"about 994 employees; 1 visit to SSO, admin or security pages",10,10,8,2026-10-01
+redwoodwillowpartners.example,2,cold,,1,1,1,
+redwoodwillowrobotics.example,4,cold,about 315 employees,2,2,2,
+redwoodyarrowdata.example,8,warm,about 866 employees; created 1 API key,8,7,3,
+redwoodyarrowmobility.example,2,cold,,4,5,4,
+redwoodzephyrbio.example,6,cold,"hit the query limit 39 times; 2 visits to SSO, admin or security pages",22,22,10,2026-10-16
+redwoodzephyrcloud.example,9,warm,"about 3,223 employees; hit the query limit 19 times",9,9,1,
+sierraanalytics.example,4,cold,,1,1,1,
+sierraaspenlegal.example,4,cold,1 pricing page view; hit the query limit 13 times,8,8,3,2026-09-16
+sierrabeaconsoftware.example,3,cold,,2,2,1,
+sierrabio.example,12,warm,"about 1,046 employees; hit the query limit 78 times; created 1 API key",28,28,11,2026-09-07
+sierracapital.example,50,hot,"hit the query limit 62 times; about 2,419 employees; created 3 API keys",10,10,1,2026-10-15
+sierracloud.example,4,cold,about 357 employees,3,3,2,
+sierracobaltbio.example,2,cold,,1,1,1,
+sierradata.example,5,cold,about 575 employees,1,1,1,
+sierraenergy.example,7,warm,created 1 API key; about 354 employees,10,10,4,
+sierraflintlabs.example,3,cold,about 309 employees,3,3,3,
+sierrafoods.example,5,cold,created 1 API key; usage up 170% on the two weeks before,3,3,2,
+sierrahalomedia.example,6,cold,"3 pricing page views; hit the query limit 22 times; 1 visit to SSO, admin or security pages",12,12,6,2026-10-05
+sierraharborsoftware.example,3,cold,usage up 633% on the two weeks before,1,1,1,
+sierrahealth.example,7,warm,"about 1,856 employees",7,7,4,
+sierrairiscapital.example,3,cold,,2,1,2,
+sierrakeellegal.example,5,cold,"1 visit to SSO, admin or security pages",2,2,1,2026-09-10
+sierrakeelsoftware.example,5,cold,about 766 employees,13,13,6,
+sierralabs.example,17,hot,created 3 API keys; hit the query limit 79 times; about 716 employees,25,26,8,2026-10-05
+sierralearning.example,2,cold,,1,1,1,
+sierralegal.example,6,cold,about 493 employees; hit the query limit 12 times,6,5,4,
+sierralogistics.example,5,cold,created 1 API key,7,7,3,
+sierralumenpartners.example,2,cold,,2,2,2,
+sierramedia.example,7,warm,"about 1,695 employees",6,5,3,
+sierramonarchlogistics.example,6,cold,about 636 employees; created 1 API key,4,4,3,
+sierranimbuslegal.example,5,cold,about 502 employees; usage up 260% on the two weeks before,1,1,1,
+sierraonyxbio.example,4,cold,hit the query limit 36 times,20,20,7,
+sierraonyxhealth.example,19,hot,"about 1,269 employees; 3 visits to SSO, admin or security pages; hit the query limit 24 times",10,10,4,2026-10-21
+sierraopalbio.example,5,cold,about 795 employees,3,3,3,
+sierrapartners.example,2,cold,,3,2,2,
+sierraquilllogistics.example,9,warm,"about 2,934 employees; hit the query limit 21 times",11,9,4,
+sierraresearch.example,2,cold,,1,2,1,
+sierrarobotics.example,22,hot,"2 visits to SSO, admin or security pages; about 1,145 employees; hit the query limit 8 times",3,3,1,2026-10-17
+sierrasecurity.example,4,cold,hit the query limit 5 times,3,3,1,
+sierrasoftware.example,2,cold,usage up 360% on the two weeks before,1,2,1,
+sierrasystems.example,5,cold,usage up 1300% on the two weeks before,2,2,2,
+sierraumberfoods.example,4,cold,hit the query limit 7 times,4,4,2,
+sierravertexsecurity.example,2,cold,,2,2,2,
+sierrawillowcloud.example,3,cold,,1,1,1,
+sierrazephyrenergy.example,4,cold,usage up 154% on the two weeks before; about 256 employees,8,8,2,
+tidalbio.example,23,hot,"5 visits to SSO, admin or security pages; about 1,941 employees; hit the query limit 19 times",8,8,1,2026-10-18
+tidalcapital.example,4,cold,usage up 292% on the two weeks before; about 308 employees,1,1,1,
+tidalcedardata.example,2,cold,,2,2,1,
+tidalcloud.example,13,hot,"about 1,985 employees; hit the query limit 55 times; created 1 API key",23,23,11,
+tidalcobalthealth.example,2,cold,,4,4,2,
+tidalcobaltmedia.example,6,cold,"about 3,509 employees",1,1,1,
+tidaldata.example,7,warm,created 1 API key; about 464 employees,11,11,3,
+tidalemberlabs.example,2,cold,,1,1,1,
+tidalembersoftware.example,1,cold,,1,1,1,
+tidalenehq.example,1,cold,usage up 148% on the two weeks before,2,2,2,
+tidalfathomcapital.example,2,cold,hit the query limit 2 times,1,1,1,
+tidalflinthealth.example,3,cold,,4,4,1,
+tidalgrovemedia.example,14,hot,"about 1,954 employees; hit the query limit 30 times; 3 pricing page views",14,14,3,2026-10-17
+tidalhealth.example,4,cold,about 508 employees,6,6,3,
+tidaljadeanalytics.example,3,cold,hit the query limit 11 times,6,6,2,
+tidaljunipersecurity.example,3,cold,,1,1,1,
+tidallearning.example,37,hot,"hit the query limit 10 times; about 4,406 employees; 1 visit to SSO, admin or security pages",2,2,2,2026-10-10
+tidallegal.example,18,hot,"about 9,238 employees; created 1 API key; 1 visit to SSO, admin or security pages",10,10,6,2026-09-26
+tidalleghq.example,1,cold,,1,1,1,
+tidallogistics.example,6,cold,about 521 employees; 1 pricing page view; usage up 145% on the two weeks before,6,6,2,2026-10-25
+tidalmedia.example,6,cold,about 775 employees,7,7,4,
+tidalnetworks.example,11,warm,hit the query limit 34 times; created 1 API key; 3 pricing page views,14,14,7,2026-10-24
+tidalnimbusstudio.example,6,cold,about 656 employees; hit the query limit 7 times,3,3,2,
+tidalonyxanalytics.example,3,cold,hit the query limit 5 times,2,2,1,
+tidalonyxstudio.example,4,cold,hit the query limit 12 times,5,5,3,
+tidalpartners.example,9,warm,hit the query limit 31 times; created 1 API key; about 367 employees,13,13,2,2026-10-25
+tidalpolarisfoods.example,2,cold,usage up 312% on the two weeks before,1,1,1,
+tidalresearch.example,11,warm,hit the query limit 14 times; about 625 employees; 1 pricing page view,4,4,1,2026-10-26
+tidalrobotics.example,9,warm,"created 1 API key; 2 visits to SSO, admin or security pages; hit the query limit 20 times",9,9,4,2026-10-17
+tidalsecurity.example,4,cold,,1,0,1,
+tidalsoftware.example,2,cold,,4,4,1,
+tidalsystems.example,2,cold,hit the query limit 2 times,1,1,1,
+tidalvertexnetworks.example,4,cold,hit the query limit 2 times,1,1,1,
+tidalwillowstudio.example,26,hot,"created 5 API keys; about 2,607 employees; hit the query limit 107 times",35,35,10,2026-10-24
+tidalyarrowenergy.example,2,cold,,2,2,1,
+umberanalytics.example,3,cold,hit the query limit 2 times,1,1,1,
+umberaspendata.example,5,cold,"1 visit to SSO, admin or security pages; 1 pricing page view",11,11,6,2026-10-15
+umberbeaconlogistics.example,3,cold,,3,3,1,
+umberbeaconresearch.example,19,hot,hit the query limit 42 times; about 709 employees; created 1 API key,11,11,5,2026-10-09
+umberbio.example,2,cold,hit the query limit 17 times,9,9,4,
+umbercapital.example,6,cold,usage up 713% on the two weeks before; about 432 employees,3,3,2,
+umbercloud.example,24,hot,"created 6 API keys; about 1,418 employees; hit the query limit 181 times",61,60,18,2026-10-26
+umberdeltaenergy.example,5,cold,about 499 employees,3,4,2,
+umberenergy.example,3,cold,usage up 560% on the two weeks before,1,1,1,
+umberfathombio.example,2,cold,,2,2,2,
+umberfathomenergy.example,6,cold,about 868 employees; usage up 251% on the two weeks before,6,6,3,
+umberflintstudio.example,3,cold,,1,1,1,
+umberhealth.example,4,cold,about 399 employees,6,6,3,
+umberirisnetworks.example,3,cold,,3,3,1,
+umberirisresearch.example,12,warm,"1 visit to SSO, admin or security pages; about 621 employees; created 1 API key",3,3,2,2026-10-25
+umberirisstudio.example,4,cold,,1,1,1,
+umberjadefoods.example,2,cold,,2,2,2,
+umberlabs.example,16,hot,"about 4,374 employees; 1 visit to SSO, admin or security pages",2,2,2,2026-10-25
+umberlegal.example,6,cold,about 510 employees; hit the query limit 27 times,13,13,6,
+umberlumenhealth.example,3,cold,,2,1,2,
+umberlumenmedia.example,7,warm,about 571 employees; 1 pricing page view,5,5,3,2026-10-09
+umberlumenresearch.example,4,cold,hit the query limit 2 times,1,1,1,
+umbermesasecurity.example,4,cold,usage up 760% on the two weeks before,1,1,1,
+umbermobility.example,8,warm,about 494 employees; created 1 API key; hit the query limit 20 times,10,10,4,2026-09-14
+umbermonarchresearch.example,5,cold,about 413 employees; 1 pricing page view,10,10,4,2026-09-10
+umbernetworks.example,3,cold,usage up 185% on the two weeks before,2,2,1,
+umbernimbusanalytics.example,3,cold,,6,6,4,
+umbernimbuslearning.example,3,cold,,10,10,5,
+umbernimbussecurity.example,5,cold,hit the query limit 2 times; about 291 employees,1,1,1,
+umberonyxcloud.example,7,warm,about 529 employees; hit the query limit 39 times,17,18,5,
+umberonyxfoods.example,5,cold,usage up 191% on the two weeks before,5,5,2,
+umberopalstudio.example,5,cold,about 452 employees,6,5,4,
+umberquillhealth.example,5,cold,created 1 API key,7,7,3,
+umberredwoodenergy.example,3,cold,hit the query limit 5 times,3,3,1,
+umberredwoodsecurity.example,7,warm,usage up 1729% on the two weeks before,5,5,2,
+umberresearch.example,4,cold,about 342 employees,4,4,1,
+umberrobotics.example,5,cold,"1 visit to SSO, admin or security pages",2,2,2,2026-10-18
+umbersecurity.example,4,cold,about 579 employees; usage up 160% on the two weeks before,1,1,1,
+umbersierranetworks.example,5,cold,1 pricing page view; about 253 employees,7,6,4,2026-10-11
+umbersoftware.example,5,cold,hit the query limit 9 times; about 275 employees,4,4,2,
+umberstudio.example,4,cold,hit the query limit 5 times,2,2,1,
+umbersystems.example,16,hot,"about 1,433 employees; hit the query limit 19 times; created 1 API key",6,6,1,2026-10-04
+umberumberdata.example,4,cold,hit the query limit 7 times; created 1 API key,3,3,1,
+umberumberhealth.example,2,cold,usage up 200% on the two weeks before,3,3,1,
+umberumberrobotics.example,5,cold,hit the query limit 36 times,11,11,3,
+umberumbersystems.example,32,hot,"about 8,958 employees; hit the query limit 110 times; created 2 API keys",30,30,9,2026-10-22
+umberwillowpartners.example,17,hot,"hit the query limit 16 times; created 2 API keys; 1 visit to SSO, admin or security pages",5,5,2,2026-10-25
+umberwillowresearch.example,7,warm,"created 1 API key; 1 visit to SSO, admin or security pages; hit the query limit 8 times",5,5,2,2026-09-30
+vertexacmefoods.example,4,cold,about 395 employees,7,7,2,
+vertexanalytics.example,4,cold,usage up 391% on the two weeks before,4,4,2,
+vertexaspencloud.example,3,cold,,4,4,1,
+vertexbeaconhealth.example,17,hot,"hit the query limit 74 times; about 1,835 employees; created 1 API key",20,20,3,2026-09-13
+vertexbeaconlabs.example,3,cold,hit the query limit 31 times,14,14,2,
+vertexbio.example,8,warm,hit the query limit 3 times; about 533 employees,1,1,1,
+vertexcapital.example,11,warm,"about 1,403 employees; hit the query limit 35 times; 2 visits to SSO, admin or security pages",15,15,7,2026-10-16
+vertexenergy.example,2,cold,hit the query limit 3 times,1,1,1,
+vertexfathomlabs.example,2,cold,,1,1,1,
+vertexfathomlearning.example,4,cold,1 pricing page view,11,12,7,2026-10-09
+vertexfoods.example,12,warm,about 979 employees; created 2 API keys; hit the query limit 40 times,22,21,6,2026-09-27
+vertexharbormedia.example,10,warm,created 2 API keys; about 676 employees; hit the query limit 7 times,4,4,2,
+vertexlabs.example,5,cold,about 526 employees,15,15,5,
+vertexlearning.example,3,cold,,5,5,1,
+vertexlegal.example,8,warm,hit the query limit 15 times; about 764 employees,5,5,1,
+vertexlogistics.example,2,cold,,1,1,1,
+vertexmedia.example,4,cold,hit the query limit 5 times,2,2,2,
+vertexmobility.example,2,cold,,1,1,1,
+vertexnimbuscloud.example,9,warm,"1 visit to SSO, admin or security pages; usage up 480% on the two weeks before",1,1,1,2026-10-23
+vertexpartners.example,3,cold,,1,1,1,
+vertexresearch.example,2,cold,,1,1,1,
+vertexrobotics.example,17,hot,"about 1,749 employees; created 3 API keys; hit the query limit 88 times",42,42,15,2026-10-17
+vertexsecurity.example,6,cold,1 pricing page view; about 323 employees,3,3,1,2026-09-02
+vertexsoftware.example,7,warm,hit the query limit 3 times; about 455 employees,1,1,1,
+vertexsystems.example,6,cold,1 pricing page view,1,1,1,2026-09-26
+vertextidalrobotics.example,5,cold,usage up 560% on the two weeks before; about 678 employees,1,1,1,
+vertexumberenergy.example,7,warm,created 1 API key; hit the query limit 24 times,12,11,4,
+vertexyarrowenergy.example,6,cold,about 688 employees,1,1,1,
+willowbio.example,2,cold,,1,1,1,
+willowcapital.example,11,warm,"hit the query limit 31 times; about 363 employees; 1 visit to SSO, admin or security pages",6,7,1,2026-10-14
+willowcloud.example,6,cold,"about 1,719 employees",4,4,3,
+willowcobaltsecurity.example,3,cold,usage up 142% on the two weeks before,1,1,1,
+willowembersystems.example,40,hot,"hit the query limit 10 times; about 3,057 employees; 1 visit to SSO, admin or security pages",2,2,2,2026-09-10
+willowenergy.example,11,warm,hit the query limit 6 times,1,1,1,
+willowfoods.example,8,warm,about 651 employees; created 1 API key,12,12,7,
+willowgrovesystems.example,11,warm,"about 1,479 employees; hit the query limit 40 times; 2 visits to SSO, admin or security pages",15,15,3,2026-10-25
+willowharborbio.example,26,hot,"about 4,265 employees; created 4 API keys; hit the query limit 144 times",64,64,24,2026-10-26
+willowhealth.example,3,cold,"1 visit to SSO, admin or security pages; 1 pricing page view",9,9,4,2026-10-22
+willowkeelenergy.example,2,cold,usage up 240% on the two weeks before,1,2,1,
+willowlabs.example,3,cold,,1,1,1,
+willowlarklearning.example,2,cold,,1,1,1,
+willowlearning.example,6,cold,hit the query limit 19 times; created 1 API key,8,8,1,
+willowlogistics.example,2,cold,,6,6,3,
+willowmedia.example,1,cold,,1,1,1,
+willowmesaanalytics.example,5,cold,hit the query limit 13 times; about 302 employees,7,7,5,
+willowmobility.example,5,cold,created 1 API key,4,4,1,
+willowmonarchlogistics.example,5,cold,about 346 employees; hit the query limit 16 times,10,9,5,
+willownetworks.example,15,hot,"hit the query limit 26 times; about 846 employees; 1 visit to SSO, admin or security pages",7,7,1,2026-09-17
+willownimbusmedia.example,18,hot,"hit the query limit 51 times; about 1,172 employees; 3 visits to SSO, admin or security pages",13,13,3,2026-10-22
+willowopallearning.example,2,cold,hit the query limit 5 times,3,3,1,
+willowopallogistics.example,9,warm,"about 1,415 employees; hit the query limit 35 times",18,19,8,2026-10-12
+willowredwooddata.example,5,cold,hit the query limit 4 times,2,2,1,
+willowresearch.example,7,warm,"about 1,300 employees",17,18,9,2026-10-09
+willowrobotics.example,2,cold,,7,7,3,
+willowsecurity.example,6,cold,about 461 employees; usage up 160% on the two weeks before,1,0,1,
+willowsierrastudio.example,21,hot,hit the query limit 48 times; about 568 employees; created 1 API key,9,9,1,2026-10-02
+willowsoftware.example,5,cold,created 1 API key; hit the query limit 32 times,19,19,7,
+willowstudio.example,2,cold,usage up 260% on the two weeks before,1,1,1,
+willowsystems.example,5,cold,about 615 employees,5,5,1,
+willowyarrowlegal.example,10,warm,"created 2 API keys; 3 visits to SSO, admin or security pages; about 352 employees",20,18,8,2026-10-14
+willowyarrowsystems.example,6,cold,about 872 employees; hit the query limit 4 times,2,2,1,
+willowzephyrsecurity.example,9,warm,"about 1,280 employees; created 1 API key",24,24,10,
+yarrowacmeenergy.example,2,cold,,1,1,1,
+yarrowacmehealth.example,6,cold,hit the query limit 11 times; created 1 API key,4,4,2,
+yarrowanalytics.example,6,cold,"1 visit to SSO, admin or security pages",2,2,1,2026-10-18
+yarrowbio.example,5,cold,hit the query limit 49 times,19,19,7,2026-10-02
+yarrowcapital.example,5,cold,created 1 API key; hit the query limit 8 times,4,4,1,
+yarrowcloud.example,11,warm,"about 1,772 employees; hit the query limit 3 times",1,1,1,
+yarrowdata.example,3,cold,hit the query limit 6 times,3,3,2,
+yarrowemberlabs.example,5,cold,about 491 employees; usage up 159% on the two weeks before,3,3,2,
+yarrowemberlogistics.example,6,cold,created 1 API key; hit the query limit 2 times; about 340 employees,1,1,1,
+yarrowenergy.example,15,hot,"created 2 API keys; hit the query limit 97 times; 6 visits to SSO, admin or security pages",39,39,16,2026-10-24
+yarrowflintbio.example,5,cold,about 303 employees,3,3,1,
+yarrowflintsoftware.example,3,cold,,2,2,1,
+yarrowfoods.example,2,cold,,3,3,3,
+yarrowhalolearning.example,2,cold,usage up 240% on the two weeks before,1,1,1,
+yarrowindigolabs.example,32,hot,"about 17,186 employees; hit the query limit 105 times; created 1 API key",33,33,13,2026-10-22
+yarrowindigolearning.example,4,cold,about 296 employees,6,6,4,
+yarrowjadesecurity.example,9,warm,"1 visit to SSO, admin or security pages; about 516 employees",3,3,1,2026-10-24
+yarrowkeelfoods.example,5,cold,hit the query limit 4 times,2,2,1,
+yarrowlabs.example,4,cold,usage up 223% on the two weeks before,2,2,1,
+yarrowlearning.example,5,cold,created 1 API key; about 287 employees,2,2,2,
+yarrowlogistics.example,3,cold,hit the query limit 2 times,1,1,1,
+yarrowmedia.example,4,cold,hit the query limit 5 times,2,2,1,
+yarrowmobgroup.example,1,cold,,2,2,1,
+yarrowmobhq.example,1,cold,usage up 260% on the two weeks before,1,1,1,
+yarrowmobility.example,6,cold,about 771 employees,13,13,5,
+yarrownimbussecurity.example,5,cold,"1 visit to SSO, admin or security pages; about 286 employees",7,7,2,2026-10-25
+yarrowpartners.example,4,cold,hit the query limit 5 times,2,2,1,
+yarrowpolarisenergy.example,4,cold,usage up 317% on the two weeks before; about 380 employees,1,1,1,
+yarrowredwoodfoods.example,4,cold,created 1 API key,2,2,1,
+yarrowrobotics.example,3,cold,usage up 188% on the two weeks before,1,1,1,
+yarrowsecurity.example,3,cold,,1,1,1,
+yarrowsoftware.example,6,cold,created 1 API key; hit the query limit 17 times; about 289 employees,10,10,5,
+yarrowstudio.example,6,cold,about 683 employees,4,3,1,
+yarrowsystems.example,4,cold,created 1 API key; hit the query limit 26 times,12,12,3,
+zephyranalytics.example,19,hot,"1 visit to SSO, admin or security pages; about 462 employees",1,1,1,2026-10-19
+zephyraspenanalytics.example,20,hot,"2 visits to SSO, admin or security pages; about 432 employees",2,2,2,2026-10-02
+zephyrbio.example,2,cold,hit the query limit 11 times,6,6,2,
+zephyrcapital.example,66,hot,"about 6,304 employees; 34 visits to SSO, admin or security pages; created 5 API keys",60,61,14,2026-10-26
+zephyrcloud.example,5,cold,about 807 employees,4,4,3,
+zephyrecholabs.example,4,cold,1 pricing page view,3,3,2,2026-10-26
+zephyrechopartners.example,4,cold,hit the query limit 9 times,4,4,2,
+zephyrfoods.example,9,warm,"about 3,012 employees",19,19,7,2026-10-18
+zephyrgraniteenergy.example,2,cold,,1,1,1,
+zephyrhalosecurity.example,2,cold,,1,1,1,
+zephyrharbornetworks.example,9,warm,created 1 API key; about 463 employees; hit the query limit 20 times,9,9,4,2026-10-10
+zephyrhealth.example,2,cold,,1,1,1,
+zephyrindigorobotics.example,3,cold,,2,2,2,
+zephyririslearning.example,4,cold,about 288 employees,10,10,7,
+zephyrlearning.example,6,cold,created 1 API key; about 330 employees; usage up 244% on the two weeks before,8,8,3,
+zephyrlegal.example,2,cold,usage up 260% on the two weeks before,1,1,1,
+zephyrmedia.example,3,cold,,1,1,1,
+zephyrmobility.example,3,cold,hit the query limit 4 times,2,2,1,
+zephyrmonarchhealth.example,4,cold,usage up 340% on the two weeks before,1,1,1,
+zephyropallogistics.example,2,cold,,2,2,1,
+zephyrpartners.example,2,cold,,5,5,2,
+zephyrquillanalytics.example,8,warm,"1 visit to SSO, admin or security pages",1,1,1,2026-10-25
+zephyrresearch.example,3,cold,,10,9,5,
+zephyrrobotics.example,4,cold,1 pricing page view,1,1,1,2026-10-08
+zephyrsecurity.example,4,cold,hit the query limit 4 times; usage up 170% on the two weeks before,2,2,2,
+zephyrsierrarobotics.example,18,hot,"about 3,820 employees; created 2 API keys; hit the query limit 80 times",35,34,15,2026-10-18
+zephyrsoftware.example,15,hot,"about 4,184 employees; hit the query limit 17 times; 1 pricing page view",6,6,2,2026-10-01
+zephyrstudio.example,4,cold,about 618 employees,3,3,2,
+zephyrsystems.example,4,cold,about 326 employees,4,4,2,
+zephyrtidalpartners.example,5,cold,about 526 employees; usage up 141% on the two weeks before,2,2,1,
+zephyrumberhealth.example,5,cold,about 776 employees,3,3,2,

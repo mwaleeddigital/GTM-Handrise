@@ -1,0 +1,521 @@
+{
+ "run_at": "2026-11-27T11:28:17+00:00",
+ "window": {
+  "start": "2026-08-28",
+  "cutoff_day": 60,
+  "cutoff_date": "2026-10-26",
+  "end_date": "2026-11-25"
+ },
+ "steps": [
+  {
+   "step": "simulate the product",
+   "seconds": 21.85
+  },
+  {
+   "step": "warehouse models",
+   "seconds": 63.67
+  },
+  {
+   "step": "PQL model",
+   "seconds": 6.09
+  },
+  {
+   "step": "experiment readout",
+   "seconds": 0.26
+  },
+  {
+   "step": "Salesforce field sync",
+   "seconds": 0.05
+  },
+  {
+   "step": "hand-raise events",
+   "seconds": 0.02
+  },
+  {
+   "step": "AE briefs",
+   "seconds": 0.0
+  }
+ ],
+ "warehouse": {
+  "timings": {
+   "01_staging": 1.35,
+   "02_domains": 0.06,
+   "resolve.py": 61.69,
+   "03_account_features": 0.38
+  },
+  "resolution": {
+   "users": 21035,
+   "work_email_users": 10892,
+   "personal_email_users_joined": 3112,
+   "domains": 1687,
+   "domain_links": 35,
+   "accounts": 1652
+  },
+  "resolution_eval": {
+   "precision": 1.0,
+   "recall": 0.9314,
+   "users_with_a_company": 15035,
+   "assigned": 14004,
+   "companies_split": 13,
+   "accounts_mixing_companies": 0
+  }
+ },
+ "volume": [
+  21035,
+  11930,
+  716658,
+  1508
+ ],
+ "model": {
+  "accounts": 1508,
+  "positives": 100,
+  "folds": 5,
+  "repeats": 4,
+  "validation": {
+   "PQL model": {
+    "auc": {
+     "mean": 0.698,
+     "sd": 0.059
+    },
+    "lift_top10": {
+     "mean": 3.356,
+     "sd": 1.149
+    },
+    "precision_top10": {
+     "mean": 0.222,
+     "sd": 0.081
+    },
+    "recall_top10": {
+     "mean": 0.334,
+     "sd": 0.114
+    },
+    "recall_top20": {
+     "mean": 0.463,
+     "sd": 0.087
+    }
+   },
+   "Seat count (5+ people on work email)": {
+    "auc": {
+     "mean": 0.631,
+     "sd": 0.045
+    },
+    "lift_top10": {
+     "mean": 2.355,
+     "sd": 0.728
+    },
+    "precision_top10": {
+     "mean": 0.157,
+     "sd": 0.052
+    },
+    "recall_top10": {
+     "mean": 0.234,
+     "sd": 0.072
+    },
+    "recall_top20": {
+     "mean": 0.389,
+     "sd": 0.084
+    }
+   },
+   "Intent rule (any SSO, admin or security visit)": {
+    "auc": {
+     "mean": 0.676,
+     "sd": 0.062
+    },
+    "lift_top10": {
+     "mean": 2.627,
+     "sd": 0.742
+    },
+    "precision_top10": {
+     "mean": 0.175,
+     "sd": 0.059
+    },
+    "recall_top10": {
+     "mean": 0.261,
+     "sd": 0.074
+    },
+    "recall_top20": {
+     "mean": 0.472,
+     "sd": 0.07
+    }
+   },
+   "Employee count (firmographics only)": {
+    "auc": {
+     "mean": 0.689,
+     "sd": 0.047
+    },
+    "lift_top10": {
+     "mean": 2.214,
+     "sd": 0.946
+    },
+    "precision_top10": {
+     "mean": 0.147,
+     "sd": 0.064
+    },
+    "recall_top10": {
+     "mean": 0.22,
+     "sd": 0.094
+    },
+    "recall_top20": {
+     "mean": 0.405,
+     "sd": 0.097
+    }
+   }
+  },
+  "calibration": [
+   {
+    "predicted": 0.019,
+    "observed": 0.026,
+    "n": 302
+   },
+   {
+    "predicted": 0.032,
+    "observed": 0.053,
+    "n": 302
+   },
+   {
+    "predicted": 0.046,
+    "observed": 0.043,
+    "n": 302
+   },
+   {
+    "predicted": 0.066,
+    "observed": 0.056,
+    "n": 301
+   },
+   {
+    "predicted": 0.172,
+    "observed": 0.153,
+    "n": 301
+   }
+  ],
+  "weights": {
+   "employees": 0.459,
+   "limit_hits_per_active": 0.299,
+   "enterprise_intent": 0.243,
+   "api_keys": 0.187,
+   "query_growth": 0.117,
+   "pricing_intent": 0.113,
+   "queries_per_active": -0.11,
+   "active_share_7d": -0.058,
+   "regulated_industry": 0.029,
+   "upgraded": 0.022,
+   "work_email_users": 0.01
+  },
+  "tiers": {
+   "hot": 151,
+   "warm": 302,
+   "cold": 1055
+  }
+ },
+ "experiment": {
+  "companies": {
+   "control": 473,
+   "limit_prompt": 485,
+   "contextual_assist": 515
+  },
+  "srm_p": 0.386,
+  "srm_ok": true,
+  "funnel": {
+   "limit_prompt": [
+    {
+     "step": "Reached the surface",
+     "n": 417
+    },
+    {
+     "step": "Clicked",
+     "n": 95
+    },
+    {
+     "step": "Booked a meeting from the product",
+     "n": 6
+    },
+    {
+     "step": "Qualified opportunity",
+     "n": 1
+    },
+    {
+     "step": "Pipeline (USD)",
+     "n": 18000
+    }
+   ],
+   "contextual_assist": [
+    {
+     "step": "Reached the surface",
+     "n": 136
+    },
+    {
+     "step": "Clicked",
+     "n": 53
+    },
+    {
+     "step": "Booked a meeting from the product",
+     "n": 27
+    },
+    {
+     "step": "Qualified opportunity",
+     "n": 22
+    },
+    {
+     "step": "Pipeline (USD)",
+     "n": 1543000
+    }
+   ]
+  },
+  "mechanism": {
+   "limit_prompt": {
+    "extra_opps_vs_control": 13.9,
+    "opps_through_the_surface": 1,
+    "share_through_surface": 0.07
+   },
+   "contextual_assist": {
+    "extra_opps_vs_control": 40.0,
+    "opps_through_the_surface": 22,
+    "share_through_surface": 0.55
+   }
+  },
+  "exposure": {
+   "limit_prompt": 0.86,
+   "contextual_assist": 0.264
+  },
+  "table": [
+   {
+    "metric": "surface_clicked",
+    "label": "Clicked the surface",
+    "variants": {
+     "control": {
+      "k": 0,
+      "n": 473,
+      "rate": 0.0,
+      "ci": [
+       0.0,
+       0.0081
+      ]
+     },
+     "limit_prompt": {
+      "k": 95,
+      "n": 485,
+      "rate": 0.1959,
+      "ci": [
+       0.163,
+       0.2335
+      ],
+      "lift_vs_control": 0.1959,
+      "p_holm": 0.0,
+      "adjusted": {
+       "effect": 0.2,
+       "ci": [
+        0.1641,
+        0.2359
+       ],
+       "p_holm": 0.0
+      }
+     },
+     "contextual_assist": {
+      "k": 53,
+      "n": 515,
+      "rate": 0.1029,
+      "ci": [
+       0.0795,
+       0.1322
+      ],
+      "lift_vs_control": 0.1029,
+      "p_holm": 0.0,
+      "adjusted": {
+       "effect": 0.1058,
+       "ci": [
+        0.0798,
+        0.1318
+       ],
+       "p_holm": 0.0
+      }
+     }
+    }
+   },
+   {
+    "metric": "meeting_booked",
+    "label": "Meeting booked",
+    "variants": {
+     "control": {
+      "k": 31,
+      "n": 473,
+      "rate": 0.0655,
+      "ci": [
+       0.0466,
+       0.0915
+      ]
+     },
+     "limit_prompt": {
+      "k": 50,
+      "n": 485,
+      "rate": 0.1031,
+      "ci": [
+       0.0791,
+       0.1333
+      ],
+      "lift_vs_control": 0.0376,
+      "p_holm": 0.0367,
+      "adjusted": {
+       "effect": 0.0412,
+       "ci": [
+        0.0065,
+        0.0759
+       ],
+       "p_holm": 0.02
+      }
+     },
+     "contextual_assist": {
+      "k": 76,
+      "n": 515,
+      "rate": 0.1476,
+      "ci": [
+       0.1196,
+       0.1808
+      ],
+      "lift_vs_control": 0.082,
+      "p_holm": 0.0001,
+      "adjusted": {
+       "effect": 0.0818,
+       "ci": [
+        0.0444,
+        0.1193
+       ],
+       "p_holm": 0.0
+      }
+     }
+    }
+   },
+   {
+    "metric": "qualified_opp",
+    "label": "Qualified opportunity",
+    "variants": {
+     "control": {
+      "k": 16,
+      "n": 473,
+      "rate": 0.0338,
+      "ci": [
+       0.0209,
+       0.0542
+      ]
+     },
+     "limit_prompt": {
+      "k": 28,
+      "n": 485,
+      "rate": 0.0577,
+      "ci": [
+       0.0402,
+       0.0822
+      ],
+      "lift_vs_control": 0.0239,
+      "p_holm": 0.0772,
+      "adjusted": {
+       "effect": 0.0287,
+       "ci": [
+        0.0024,
+        0.0549
+       ],
+       "p_holm": 0.0325
+      }
+     },
+     "contextual_assist": {
+      "k": 57,
+      "n": 515,
+      "rate": 0.1107,
+      "ci": [
+       0.0864,
+       0.1407
+      ],
+      "lift_vs_control": 0.0769,
+      "p_holm": 0.0,
+      "adjusted": {
+       "effect": 0.0777,
+       "ci": [
+        0.0466,
+        0.1089
+       ],
+       "p_holm": 0.0
+      }
+     }
+    }
+   },
+   {
+    "metric": "self_serve_upgrade",
+    "label": "Self-serve upgrade (guardrail)",
+    "variants": {
+     "control": {
+      "k": 39,
+      "n": 473,
+      "rate": 0.0825,
+      "ci": [
+       0.0609,
+       0.1107
+      ]
+     },
+     "limit_prompt": {
+      "k": 42,
+      "n": 485,
+      "rate": 0.0866,
+      "ci": [
+       0.0647,
+       0.115
+      ],
+      "lift_vs_control": 0.0041,
+      "p_holm": 0.8176,
+      "adjusted": {
+       "effect": 0.0052,
+       "ci": [
+        -0.0299,
+        0.0404
+       ],
+       "p_holm": 0.77
+      }
+     },
+     "contextual_assist": {
+      "k": 58,
+      "n": 515,
+      "rate": 0.1126,
+      "ci": [
+       0.0881,
+       0.1428
+      ],
+      "lift_vs_control": 0.0302,
+      "p_holm": 0.2228,
+      "adjusted": {
+       "effect": 0.0299,
+       "ci": [
+        -0.007,
+        0.0667
+       ],
+       "p_holm": 0.2241
+      }
+     }
+    }
+   }
+  ],
+  "pipeline_usd": {
+   "control": 1395000,
+   "limit_prompt": 1858000,
+   "contextual_assist": 3641000
+  },
+  "pipeline_per_company": {
+   "control": 2949,
+   "limit_prompt": 3831,
+   "contextual_assist": 7070
+  },
+  "decisions": {
+   "limit_prompt": "hold: the lift is mostly outside the surface (1 of about 14 extra opportunities came through it); re-run before shipping",
+   "contextual_assist": "ship: more qualified opportunities, through the surface itself, guardrail holds"
+  }
+ },
+ "sync": {
+  "mode": "dry run",
+  "changed": 1508,
+  "unchanged": 0,
+  "file": "data/out/salesforce_account_upsert.csv"
+ },
+ "handraises": {
+  "mode": "dry run",
+  "sent": 30,
+  "rejected": 0,
+  "file": "data/out/handraise_events.jsonl"
+ }
+}
